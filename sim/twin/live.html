@@ -1,0 +1,37 @@
+<!doctype html><meta charset="utf-8"><title>Piper sim teleop</title>
+<style>
+ body{margin:0;background:#101820;color:#e8eef2;font:15px/1.4 system-ui,sans-serif}
+ header{display:flex;gap:18px;align-items:center;padding:10px 16px;flex-wrap:wrap}
+ .pill{padding:3px 10px;border-radius:999px;background:#24323d;white-space:nowrap;font-variant-numeric:tabular-nums}
+ #speed{margin-left:auto;min-width:9.5em;text-align:center}
+ #rec{min-width:11em;text-align:center}#hold{min-width:10em;text-align:center}#mode{min-width:4.5em;text-align:center}#lead{min-width:9.5em;text-align:center}
+ .on{background:#1f7a4d}.rec{background:#b3261e}.warn{background:#8a6d1a}
+ button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid #3a4b58;background:#1b2731;color:#e8eef2;cursor:pointer}
+ img{display:block;width:100%;max-width:1280px;margin:0 auto}
+ small{opacity:.7}
+</style>
+<header>
+ <span id="mode" class="pill">…</span><span id="place" class="pill"></span>
+ <span id="lead" class="pill"></span><span id="hold" class="pill"></span><span id="rec" class="pill"></span><span id="saved" class="pill"></span>
+ <span>
+  <button onclick="cmd('1')">1 · reset A</button><button onclick="cmd('2')">2 · reset B</button><button onclick="cmd('3')">3 · reset C</button>
+  <button onclick="cmd('b')">b · teleop</button><button onclick="cmd('f')">f · free</button>
+  <button onclick="cmd('s')">s · record</button><button onclick="cmd('n')">n · save</button><button onclick="cmd('d')">d · discard</button>
+ </span>
+ <span id="speed" class="pill"></span>
+</header>
+<img id="view" alt="the workspace camera and a top-down sketch">
+<header><small>Left: the workspace camera. Right: a top-down sketch of the cloth (brighter is higher). Move the leaders at the pace shown on the right of the bar.</small></header>
+<script>
+const cmd=c=>fetch('/cmd?c='+c), $=id=>document.getElementById(id);
+// one picture at a time, the next asked for when this one lands: a dropped request just tries again
+const next=()=>{const i=new Image(); i.onload=()=>{$('view').src=i.src; setTimeout(next,60)}; i.onerror=()=>setTimeout(next,500); i.src='/frame?'+Date.now()}; next();
+addEventListener('keydown',e=>{if('123bfsnd'.includes(e.key))cmd(e.key)});
+setInterval(async()=>{let s; try{s=await (await fetch('/status')).json()}catch(e){$('mode').textContent='sim not answering'; $('mode').className='pill warn'; return}
+ $('mode').textContent=s.mode==='teleop'?'TELEOP':'free'; $('mode').className='pill '+(s.mode==='teleop'?'on':'');
+ $('place').textContent='placement '+s.placement; $('speed').textContent=s.speed.toFixed(2)+'× real time';
+ $('lead').textContent=s.leaders?'leaders connected':'no leaders'; $('lead').className='pill '+(s.leaders?'on':'warn');
+ $('hold').textContent='holding L '+s.holding[0]+' · R '+s.holding[1];
+ $('rec').textContent=s.recording?('● recording '+(s.frames/30).toFixed(1)+' s'):'not recording'; $('rec').className='pill '+(s.recording?'rec':'');
+ $('saved').textContent=s.saved+' saved';},500);
+</script>

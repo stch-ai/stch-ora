@@ -1,0 +1,151 @@
+{
+ "about": "The Piper jeans-spreading station of 2026-12-05 as the sim builds it (twin.py --rig rig_jeans.json). Measured from the day's take-over corrections (piper_spread_jeans_dagger_r1) with tools/, unless a note says otherwise. Frame 'rig' as in rig.json.",
+ "dataset": "stch-ai/piper_spread_jeans_ep20_50",
+ "task": "Spread the jeans",
+ "fps": 30,
+ "sim_origin": [
+  0.25,
+  0.0,
+  0.8
+ ],
+ "base_spacing_m": {
+  "measured": 0.57,
+  "sim": 0.57,
+  "note": "centre to centre by tape measure, 2026-12-10 (tools/calib_head.py had left it at its 0.57 start). ClothDojo's station is 0.60: twin.py writes a copy with each base 1.5 cm nearer the centre line"
+ },
+ "table_z_m": {
+  "value": -0.024,
+  "note": "Measured 2026-12-11 (tools/table_height.py --touches on stch/piper_calib_touch2: each follower's shut fingertips pushed onto the bare table at 9 to 10 spots, near and far, up to 50 deg to either side, each traced back to no push). Over its spots the left arm reads 27.3 +- 0.7 mm and the right 20.9 +- 0.6 mm; both read 24 mm under the base. The left drops about 0.5 deg with reach and the right rises about 0.4 deg (each +- 0.3 deg): a base tilt and a shoulder zero fit equally well, and the twin has neither, so its fingertips are up to 3 mm high on the left and low on the right at mid reach. Not there: the 1 deg lean of the left arm in #254, which was the operator pressing (a follower gives 0.37 mm per mm pushed). Was 30 mm, from the lowest fingertips in the corrections data."
+ },
+ "gripper": {
+  "open_value": 1.0,
+  "attach_below": 0.15,
+  "release_above": 0.3,
+  "note": "Since 2026-12-01 the dataset's gripper value is 0 open, 1 shut (meta/gripper.json), so the jaw opening is 1 - value. The rest as rig.json.",
+  "release_clear_s": 1.0,
+  "patch": 128,
+  "seeds": 48,
+  "capture_radius_m": 0.02,
+  "one_is_shut": true
+ },
+ "head_camera": {
+  "position_m": [
+   -0.0529,
+   -0.0251,
+   0.8364
+  ],
+  "yaw_pitch_roll_rad": [
+   0.1099,
+   1.078,
+   0.0994
+  ],
+  "focal_px": 502.5,
+  "image": [
+   640,
+   480
+  ],
+  "note": "tools/calib_head.py --hue 95 135 --overhead on 90 frames of the corrections, focal free (13.7 px): the Orbbec Gemini 335, 0.84 m above the bases and almost over them, 62 deg down"
+ },
+ "wrist_camera": {
+  "parent": "link6",
+  "image": [
+   640,
+   480
+  ],
+  "left": {
+   "position_m": [
+    -0.0866,
+    0.0111,
+    0.0562
+   ],
+   "look_dir": [
+    0.6161,
+    0.0293,
+    0.7871
+   ],
+   "up_dir": [
+    -0.7874,
+    0.0458,
+    0.6147
+   ],
+   "focal_px": 340.5
+  },
+  "right": {
+   "position_m": [
+    -0.0721,
+    0.0024,
+    0.0707
+   ],
+   "look_dir": [
+    0.6216,
+    -0.0038,
+    0.7833
+   ],
+   "up_dir": [
+    -0.7833,
+    -0.0122,
+    0.6215
+   ],
+   "focal_px": 360.1
+  },
+  "note": "Measured 2026-12-11 for the Gemini 305s (tools/calib_wrist.py --init-rig ... --k1 0 on stch/piper_calib_wrist, a green T-shirt flat on the table, 440 frames a side). The fit is the shirt's outline (it overlaps 0.81 left, 0.80 right) and the top of the shut jaws, which sits at one place in each camera's picture (column 347, row 279 left; 340, 276 right) and is what tells a camera further back from a narrower lens: the model's jaws come within 1 px of it on the left and 3 px on the right. Lens centre above the gripper's centre line: 8.7 cm left, 7.2 cm right (a ruler: 8.3 to 9 cm). Both tilt 38 deg towards the fingertips. Not settled: the two real pictures show the jaws at the same place, so the mounts are alike, yet the fits differ by 1.5 cm and 3 deg of lens; the left one put on both costs the right 0.04 of overlap and 3 px at the jaws. Each side keeps its own fit; --vary's camera draws (2 cm, 0.1 rad, 32 px) span the difference."
+ },
+ "shirt": {
+  "garment_id": "stch_jeans_v3",
+  "centre_m": [
+   0.34,
+   0.0
+  ],
+  "rgb": [
+   0.03,
+   0.033,
+   0.04
+  ],
+  "scale": 1.0,
+  "note": "sim/jeans.py: two panels, 104 cm long, 44 cm at the hip, 19 cm hems; v3 is v2's size with the legs parting at the crotch (v2's were one sheet for 18 cm below it). Sizes from the flat jeans at the end of a correction, cast onto the table through the head camera. The key is still 'shirt' because twin.py reads it",
+  "texture": {
+   "file": "stch_jeans_v3.png",
+   "scale": [
+    0.0078125,
+    0.0078125
+   ],
+   "translation": [
+    0.0,
+    0.25
+   ]
+  }
+ },
+ "table": {
+  "rgb": [
+   0.86,
+   0.86,
+   0.86
+  ],
+  "roughness": 0.12,
+  "centre_m": [
+   0.75,
+   0.0
+  ],
+  "half_extents_m": [
+   1.0,
+   1.2
+  ],
+  "note": "a white glossy conference table that runs past every view"
+ },
+ "cloth": {
+  "spec": {
+   "cloth_density": 0.4,
+   "stretch_stiffness_uv": [
+    300.0,
+    300.0,
+    60.0
+   ],
+   "bend_stiffness_uv": [
+    0.0001,
+    5e-05,
+    2.5e-05
+   ]
+  },
+  "note": "Denim, set by sim/cloth_test.py on 2026-12-05. ClothDojo's tee numbers (stretch 50, 50, shear 2.5; bend 1.25e-6) let 10 cm of leg hang at 84 deg past a table edge and sheared like rubber. Two layers of 12 oz denim hold at about 41 deg: bend 7e-5 gave 57 deg and 1.25e-4 gave 24, so 1e-4. Above 4e-4 the legs curl upward. Stretch and shear are 6 and 24 times the tee's; hanging 35 cm stretches 0.2 %. Density is 12 oz denim's."
+ }
+}

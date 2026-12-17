@@ -1,0 +1,124 @@
+{
+ "about": "The real Piper shirt-fold rig as the sim builds it. Every number here was measured from stch-ai/piper_green_shirt_fold (tools/, README) unless its note says otherwise. Frame 'rig': origin midway between the follower bases on their mounting plane, x forward, y to the left arm, z up. ClothDojo's world puts that origin at sim_origin.",
+ "dataset": "stch-ai/piper_green_shirt_fold",
+ "task": "Fold a t-shirt",
+ "fps": 30,
+ "sim_origin": [
+  0.25,
+  0.0,
+  0.8
+ ],
+ "base_spacing_m": {
+  "measured": 0.614,
+  "sim": 0.6,
+  "note": "tools/calib_head.py; ClothDojo's station is 0.60 and is used as it is"
+ },
+ "table_z_m": {
+  "value": -0.03,
+  "note": "tools/table_height.py: where the fingertips bottom out. ClothDojo mounts its arms flush with the table"
+ },
+ "gripper": {
+  "open_value": 0.82,
+  "attach_below": 0.1,
+  "release_above": 0.25,
+  "note": "dataset value / open_value = jaw opening 0..1 (0 is shut, whatever the column's name says). ClothDojo pins cloth to a gripper that closes below attach_below and frees it above release_above; its own release is 0.7, but the rig's operator opens to only 0.45-0.65 of the count. After a release ClothDojo lets the jaws pass through cloth for 1/6 s so they come away; here release_clear_s, because a jaw that was under a folded layer otherwise lifts the stack as the arm leaves (seen in the scripted fold, 2026-11-20). ClothDojo pins at most 32 particles found within 1 cm of the pinch point, about a 3 cm patch of whichever layers are nearest; on a folded stack that lifts a scrap of the middle layers and leaves the rest (traced on the sleeve fold, 2026-11-21). patch, seeds and capture_radius_m make the hold jaw-sized and through the stack, as two jaw pads are",
+  "release_clear_s": 1.0,
+  "patch": 128,
+  "seeds": 48,
+  "capture_radius_m": 0.02
+ },
+ "head_camera": {
+  "position_m": [
+   -0.3724,
+   -0.1622,
+   1.0187
+  ],
+  "yaw_pitch_roll_rad": [
+   0.1649,
+   0.9029,
+   0.227
+  ],
+  "focal_px": 662.0,
+  "image": [
+   640,
+   480
+  ],
+  "note": "tools/calib_head.py on 90 frames, focal pinned to the Brio 100's datasheet (58 deg diagonal)"
+ },
+ "wrist_camera": {
+  "parent": "link6",
+  "image": [
+   640,
+   480
+  ],
+  "left": {
+   "position_m": [
+    -0.0688,
+    -0.0134,
+    0.0608
+   ],
+   "look_dir": [
+    0.353,
+    0.0887,
+    0.9314
+   ],
+   "up_dir": [
+    -0.9289,
+    -0.086,
+    0.3602
+   ],
+   "focal_px": 254.6
+  },
+  "right": {
+   "position_m": [
+    -0.0782,
+    0.0082,
+    0.0559
+   ],
+   "look_dir": [
+    0.4424,
+    -0.1192,
+    0.8889
+   ],
+   "up_dir": [
+    -0.8968,
+    -0.0455,
+    0.4402
+   ],
+   "focal_px": 296.4
+  },
+  "note": "tools/calib_wrist.py on 250 frames a side: the head camera's shirt outline laid over each wrist frame (1 - IoU 0.35 left, 0.23 right), and the gripper's own jaws on the dark pixels below. The two focal lengths should be equal (same webcam model) and are not: the outline can't fully separate focal length from where the camera sits"
+ },
+ "shirt": {
+  "garment_id": "rand_1D2QC3LG5R",
+  "centre_m": [
+   0.35,
+   -0.02
+  ],
+  "collar_towards": "+x",
+  "rgb": [
+   0.13,
+   0.24,
+   0.12
+  ],
+  "note": "tools/shirt_from_head.py: median start over the 50 episodes. The garment is the plainest short-sleeve tee in ClothDojo's library (its others are hooded or flared), scaled to the green shirt's 0.72 m length; its body is then about 0.42 m wide against the real 0.5. Not a model of the green shirt",
+  "scale": 0.78
+ },
+ "table": {
+  "rgb": [
+   0.8,
+   0.8,
+   0.82
+  ],
+  "roughness": 0.2,
+  "centre_m": [
+   0.75,
+   0.0
+  ],
+  "half_extents_m": [
+   1.0,
+   1.2
+  ],
+  "note": "the real table runs past every camera's view on three sides; its size here is only 'big enough'"
+ }
+}

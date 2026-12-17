@@ -1,0 +1,3176 @@
+{
+ "about": "Poly Haven table tops and indoor environment maps for twin.py --vary (sim/looks.py catalog wrote this)",
+ "source": {
+  "name": "Poly Haven",
+  "license": "CC0",
+  "license_url": "https://polyhaven.com/license",
+  "selected_on": "2026-12-10"
+ },
+ "resolution": "1k",
+ "table_categories": [
+  "concrete",
+  "fabric",
+  "leather",
+  "metal",
+  "plaster",
+  "plaster-concrete",
+  "tiles",
+  "wood"
+ ],
+ "left_out_categories": [
+  "aerial",
+  "asphalt",
+  "bark",
+  "brick",
+  "cobblestone",
+  "collection: moon",
+  "fur",
+  "gravel",
+  "road",
+  "rock",
+  "roofing",
+  "sand",
+  "snow",
+  "terrain"
+ ],
+ "tables": [
+  {
+   "id": "american_walnut_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "angli_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "anti_slip_concrete",
+   "size_mm": [
+    2500.0,
+    2500.0
+   ]
+  },
+  {
+   "id": "ash_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "bamboo_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "bamboo_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "bamboo_wall_02",
+   "size_mm": [
+    1700.0000476837158,
+    1700.0000476837158
+   ]
+  },
+  {
+   "id": "bamboo_wall_03",
+   "size_mm": [
+    1850.000023841858,
+    1850.000023841858
+   ]
+  },
+  {
+   "id": "beam_wall_01",
+   "size_mm": [
+    999.9990463256836,
+    999.998927116394
+   ]
+  },
+  {
+   "id": "beige_wall_001",
+   "size_mm": [
+    3000.0,
+    3000.000238418579
+   ]
+  },
+  {
+   "id": "beige_wall_002",
+   "size_mm": [
+    3000.0,
+    3000.000238418579
+   ]
+  },
+  {
+   "id": "bi_stretch",
+   "size_mm": [
+    264.5644946243421,
+    264.4000053405762
+   ]
+  },
+  {
+   "id": "black_oak_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "black_painted_planks",
+   "size_mm": [
+    1599.9999046325684,
+    1599.9999046325684
+   ]
+  },
+  {
+   "id": "black_walnut_veneer_01",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "black_walnut_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "black_walnut_veneer_03",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "blue_metal_plate",
+   "size_mm": [
+    2500.0,
+    2500.0
+   ]
+  },
+  {
+   "id": "blue_painted_planks",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "blue_plaster_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "blue_plaster_weathered",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "brown_floor_tiles",
+   "size_mm": [
+    1700.0000476837158,
+    1700.0000476837158
+   ]
+  },
+  {
+   "id": "brown_leather",
+   "size_mm": [
+    400.0000059604645,
+    400.00003576278687
+   ]
+  },
+  {
+   "id": "brown_planks_03",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brown_planks_04",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brown_planks_05",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brown_planks_07",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brown_planks_08",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brown_planks_09",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "brushed_concrete",
+   "size_mm": [
+    2500.0,
+    2500.0
+   ]
+  },
+  {
+   "id": "brushed_concrete_03",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "brushed_concrete_04",
+   "size_mm": [
+    2000.9167194366455,
+    2000.917911529541
+   ]
+  },
+  {
+   "id": "brushed_concrete_2",
+   "size_mm": [
+    2500.0,
+    2500.0
+   ]
+  },
+  {
+   "id": "caban",
+   "size_mm": [
+    273.9921411828764,
+    273.2999920845032
+   ]
+  },
+  {
+   "id": "checkered_pavement_tiles",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "cherry_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "chipped_concrete",
+   "size_mm": [
+    2002.079963684082,
+    2002.0811557769775
+   ]
+  },
+  {
+   "id": "clay_floor_001",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "clay_plaster",
+   "size_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+   ]
+  },
+  {
+   "id": "climbing_wall_02",
+   "size_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+   ]
+  },
+  {
+   "id": "coated_pine",
+   "size_mm": [
+    740.0000095367432,
+    740.0000095367432
+   ]
+  },
+  {
+   "id": "coated_pine_02",
+   "size_mm": [
+    1049.7100353240967,
+    1049.7100353240967
+   ]
+  },
+  {
+   "id": "concrete",
+   "size_mm": [
+    4000.0,
+    4000.0
+   ]
+  },
+  {
+   "id": "concrete_block_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_block_wall_02",
+   "size_mm": [
+    2005.000114440918,
+    2005.000114440918
+   ]
+  },
+  {
+   "id": "concrete_block_wall_03",
+   "size_mm": [
+    1809.999942779541,
+    1809.999942779541
+   ]
+  },
+  {
+   "id": "concrete_debris",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_floor",
+   "size_mm": [
+    2079.9996852874756,
+    2079.9996852874756
+   ]
+  },
+  {
+   "id": "concrete_floor_01",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_floor_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_floor_damaged_01",
+   "size_mm": [
+    5000.0,
+    5000.0
+   ]
+  },
+  {
+   "id": "concrete_floor_painted",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_floor_worn_001",
+   "size_mm": [
+    3000.0,
+    3000.000238418579
+   ]
+  },
+  {
+   "id": "concrete_floor_worn_02",
+   "size_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+   ]
+  },
+  {
+   "id": "concrete_layers",
+   "size_mm": [
+    1549.9999523162842,
+    1549.9999523162842
+   ]
+  },
+  {
+   "id": "concrete_layers_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_moss",
+   "size_mm": [
+    3000.000238418579,
+    3000.000238418579
+   ]
+  },
+  {
+   "id": "concrete_panels",
+   "size_mm": [
+    8000.0,
+    8000.0
+   ]
+  },
+  {
+   "id": "concrete_pavement",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "concrete_pavement_03",
+   "size_mm": [
+    2099.9999046325684,
+    2099.9999046325684
+   ]
+  },
+  {
+   "id": "concrete_pavers_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_pavers_03",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_slab_wall",
+   "size_mm": [
+    2299.999952316284,
+    2299.999952316284
+   ]
+  },
+  {
+   "id": "concrete_slab_wall_02",
+   "size_mm": [
+    2102.315902709961,
+    2102.315902709961
+   ]
+  },
+  {
+   "id": "concrete_tile_facade",
+   "size_mm": [
+    2089.9999141693115,
+    2089.9999141693115
+   ]
+  },
+  {
+   "id": "concrete_tiles",
+   "size_mm": [
+    1850.0001430511475,
+    1850.0001430511475
+   ]
+  },
+  {
+   "id": "concrete_tiles_02",
+   "size_mm": [
+    1825.0000476837158,
+    1825.0000476837158
+   ]
+  },
+  {
+   "id": "concrete_wall_001",
+   "size_mm": [
+    1500.0001192092896,
+    1500.0
+   ]
+  },
+  {
+   "id": "concrete_wall_003",
+   "size_mm": [
+    3000.0,
+    3000.000238418579
+   ]
+  },
+  {
+   "id": "concrete_wall_004",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_wall_005",
+   "size_mm": [
+    1149.999976158142,
+    1150.0000953674316
+   ]
+  },
+  {
+   "id": "concrete_wall_006",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "concrete_wall_007",
+   "size_mm": [
+    2159.9998474121094,
+    2159.9998474121094
+   ]
+  },
+  {
+   "id": "concrete_wall_008",
+   "size_mm": [
+    2710.0000381469727,
+    2710.0000381469727
+   ]
+  },
+  {
+   "id": "concrete_wall_009",
+   "size_mm": [
+    1804.9999475479126,
+    1804.9999475479126
+   ]
+  },
+  {
+   "id": "container_side",
+   "size_mm": [
+    1940.000057220459,
+    1939.9999380111694
+   ]
+  },
+  {
+   "id": "coral_fort_wall_02",
+   "size_mm": [
+    991.7500019073486,
+    991.7501211166382
+   ]
+  },
+  {
+   "id": "corrugated_iron_02",
+   "size_mm": [
+    2700.000047683716,
+    2700.000047683716
+   ]
+  },
+  {
+   "id": "corrugated_iron_03",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "cotton_jersey",
+   "size_mm": [
+    263.6027473872483,
+    263.7999951839447
+   ]
+  },
+  {
+   "id": "cracked_concrete",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "cracked_concrete_02",
+   "size_mm": [
+    2230.0000190734863,
+    2230.0000190734863
+   ]
+  },
+  {
+   "id": "crepe_georgette",
+   "size_mm": [
+    261.1946943115489,
+    265.5999958515167
+   ]
+  },
+  {
+   "id": "crepe_satin",
+   "size_mm": [
+    263.19942218838304,
+    267.8999900817871
+   ]
+  },
+  {
+   "id": "damaged_concrete_floor",
+   "size_mm": [
+    4500.0,
+    4500.0
+   ]
+  },
+  {
+   "id": "damaged_concrete_floor_02",
+   "size_mm": [
+    3499.999761581421,
+    3499.999761581421
+   ]
+  },
+  {
+   "id": "damaged_concrete_floor_03",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "dark_paneled_wood",
+   "size_mm": [
+    1400.0000953674316,
+    1400.0000953674316
+   ]
+  },
+  {
+   "id": "dark_planks",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "dark_wood",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "dark_wooden_planks",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "denim_fabric",
+   "size_mm": [
+    100.00000149011612,
+    99.99999403953552
+   ]
+  },
+  {
+   "id": "denim_fabric_03",
+   "size_mm": [
+    271.42801281852286,
+    270.9999978542328
+   ]
+  },
+  {
+   "id": "denim_fabric_04",
+   "size_mm": [
+    272.8973422962554,
+    269.3000137805939
+   ]
+  },
+  {
+   "id": "denim_fabric_05",
+   "size_mm": [
+    270.1520343364256,
+    271.49999141693115
+   ]
+  },
+  {
+   "id": "denim_fabric_06",
+   "size_mm": [
+    254.15802731412134,
+    254.0000081062317
+   ]
+  },
+  {
+   "id": "denmin_fabric_02",
+   "size_mm": [
+    100.00000149011612,
+    99.99999403953552
+   ]
+  },
+  {
+   "id": "diagonal_parquet",
+   "size_mm": [
+    2359.999418258667,
+    2359.999418258667
+   ]
+  },
+  {
+   "id": "diamond_concrete_pavers",
+   "size_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+   ]
+  },
+  {
+   "id": "dirty_carpet",
+   "size_mm": [
+    599.9999046325684,
+    599.9999046325684
+   ]
+  },
+  {
+   "id": "dirty_tiles",
+   "size_mm": [
+    2259.999990463257,
+    2259.999990463257
+   ]
+  },
+  {
+   "id": "distressed_painted_planks",
+   "size_mm": [
+    1599.9999046325684,
+    1599.9999046325684
+   ]
+  },
+  {
+   "id": "embedded_plank_flooring",
+   "size_mm": [
+    2029.9999713897705,
+    2029.9999713897705
+   ]
+  },
+  {
+   "id": "european_walnut_veneer_04",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "european_walnut_veneer_05",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "exterior_wall_cladding_03",
+   "size_mm": [
+    1960.0000381469727,
+    1960.0000381469727
+   ]
+  },
+  {
+   "id": "fabric_leather_01",
+   "size_mm": [
+    400.0000059604645,
+    400.00003576278687
+   ]
+  },
+  {
+   "id": "fabric_leather_02",
+   "size_mm": [
+    500.0,
+    499.9999403953552
+   ]
+  },
+  {
+   "id": "fine_grained_wood",
+   "size_mm": [
+    600.0000238418579,
+    600.0000238418579
+   ]
+  },
+  {
+   "id": "flamed_black_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "floral_jacquard",
+   "size_mm": [
+    252.9498182468769,
+    383.59999656677246
+   ]
+  },
+  {
+   "id": "garage_floor",
+   "size_mm": [
+    1886.4402770996094,
+    1886.4402770996094
+   ]
+  },
+  {
+   "id": "gingham_check",
+   "size_mm": [
+    283.65123073689267,
+    296.79998755455017
+   ]
+  },
+  {
+   "id": "granite_tile_03",
+   "size_mm": [
+    1802.0000457763672,
+    1802.0000457763672
+   ]
+  },
+  {
+   "id": "granular_concrete",
+   "size_mm": [
+    2400.0000953674316,
+    2400.0000953674316
+   ]
+  },
+  {
+   "id": "gravel_concrete",
+   "size_mm": [
+    2119.999885559082,
+    2119.999885559082
+   ]
+  },
+  {
+   "id": "gravel_concrete_02",
+   "size_mm": [
+    2099.9996662139893,
+    2099.9999046325684
+   ]
+  },
+  {
+   "id": "gravel_concrete_03",
+   "size_mm": [
+    2099.9999046325684,
+    2099.9999046325684
+   ]
+  },
+  {
+   "id": "gravel_concrete_04",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "gravel_embedded_concrete",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "gravel_embedded_concrete_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "green_metal_rust",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "green_rough_planks",
+   "size_mm": [
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "id": "grey_cartago_01",
+   "size_mm": [
+    750.0000596046448,
+    750.0000596046448
+   ]
+  },
+  {
+   "id": "grey_cartago_03",
+   "size_mm": [
+    930.0000071525574,
+    930.0000071525574
+   ]
+  },
+  {
+   "id": "grey_lati_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grey_oak_veneer_01",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grey_oak_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grey_plaster",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grey_plaster_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grey_plaster_03",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "grooved_concrete_driveway",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "hacked_concrete",
+   "size_mm": [
+    1500.0001192092896,
+    1500.0001192092896
+   ]
+  },
+  {
+   "id": "hangar_concrete_floor",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "herringbone_concrete_tile",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "herringbone_concrete_tile_02",
+   "size_mm": [
+    2214.9999141693115,
+    2214.9999141693115
+   ]
+  },
+  {
+   "id": "herringbone_concrete_tile_03",
+   "size_mm": [
+    2140.000104904175,
+    2140.000104904175
+   ]
+  },
+  {
+   "id": "herringbone_parquet",
+   "size_mm": [
+    3400.0000953674316,
+    3400.0000953674316
+   ]
+  },
+  {
+   "id": "hessian_230",
+   "size_mm": [
+    268.7538661074732,
+    267.1999931335449
+   ]
+  },
+  {
+   "id": "hessian_380",
+   "size_mm": [
+    273.86577004511844,
+    273.79998564720154
+   ]
+  },
+  {
+   "id": "hexagonal_concrete_paving",
+   "size_mm": [
+    1600.0003814697266,
+    1600.0001430511475
+   ]
+  },
+  {
+   "id": "hinoki_planks",
+   "size_mm": [
+    1889.9999856948853,
+    1889.9999856948853
+   ]
+  },
+  {
+   "id": "interior_tiles",
+   "size_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+   ]
+  },
+  {
+   "id": "interlocking_concrete_pavers",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "japanese_cedar_planks",
+   "size_mm": [
+    1130.000114440918,
+    1130.000114440918
+   ]
+  },
+  {
+   "id": "jersey_melange",
+   "size_mm": [
+    290.62397202303356,
+    276.19999647140503
+   ]
+  },
+  {
+   "id": "jogging_melange",
+   "size_mm": [
+    273.4973732349353,
+    273.2999920845032
+   ]
+  },
+  {
+   "id": "kitchen_wood",
+   "size_mm": [
+    600.0000238418579,
+    600.0000238418579
+   ]
+  },
+  {
+   "id": "knitted_fleece",
+   "size_mm": [
+    266.35669526830077,
+    270.3999876976013
+   ]
+  },
+  {
+   "id": "lacquered_cherry_wood",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "laminate_floor",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "laminate_floor_02",
+   "size_mm": [
+    1699.9999284744263,
+    1700.0000476837158
+   ]
+  },
+  {
+   "id": "laminate_floor_03",
+   "size_mm": [
+    2079.9996852874756,
+    2079.9996852874756
+   ]
+  },
+  {
+   "id": "leather_white",
+   "size_mm": [
+    300.00001192092896,
+    300.00001192092896
+   ]
+  },
+  {
+   "id": "medieval_wall_01",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "medieval_wood",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "metal_grate_rusty",
+   "size_mm": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "id": "metal_plate",
+   "size_mm": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "id": "metal_plate_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "mocha_oak_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "moss_wood",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "natural_walnut_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oak_veneer_01",
+   "size_mm": [
+    1830.0000429153442,
+    1830.0000429153442
+   ]
+  },
+  {
+   "id": "oak_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oak_veneer_03",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oak_veneer_04",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oak_veneer_05",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oak_wood_planks",
+   "size_mm": [
+    1200.0000476837158,
+    1200.0000476837158
+   ]
+  },
+  {
+   "id": "okoume_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "old_mosaic_floor",
+   "size_mm": [
+    2000.000238418579,
+    2000.000238418579
+   ]
+  },
+  {
+   "id": "old_planks_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "old_wood_floor",
+   "size_mm": [
+    3000.0,
+    3000.0
+   ]
+  },
+  {
+   "id": "old_wooden_floor_01",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "old_wooden_floor_02",
+   "size_mm": [
+    2029.9999713897705,
+    2029.9999713897705
+   ]
+  },
+  {
+   "id": "old_wooden_floor_03",
+   "size_mm": [
+    1199.049949645996,
+    1199.049949645996
+   ]
+  },
+  {
+   "id": "olive_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "oriented_strand_board",
+   "size_mm": [
+    2509.999990463257,
+    2509.999990463257
+   ]
+  },
+  {
+   "id": "painted_concrete",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "painted_concrete_02",
+   "size_mm": [
+    4000.0,
+    4000.0
+   ]
+  },
+  {
+   "id": "painted_metal_shutter",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "painted_plaster_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "patterned_clay_plaster",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "patterned_concrete_pavers",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "patterned_concrete_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "patterned_plaster_wall",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "pavement_02",
+   "size_mm": [
+    2119.999647140503,
+    2119.999885559082
+   ]
+  },
+  {
+   "id": "pebble_embedded_pavement",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "plank_flooring",
+   "size_mm": [
+    1339.9999141693115,
+    1340.0001525878906
+   ]
+  },
+  {
+   "id": "plank_flooring_02",
+   "size_mm": [
+    1980.0000190734863,
+    1980.0000190734863
+   ]
+  },
+  {
+   "id": "plank_flooring_03",
+   "size_mm": [
+    2250.0,
+    2250.0
+   ]
+  },
+  {
+   "id": "plank_flooring_04",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "planks_brown_10",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "plaster_grey_04",
+   "size_mm": [
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "id": "plaster_stone_wall_01",
+   "size_mm": [
+    2299.999952316284,
+    2299.999952316284
+   ]
+  },
+  {
+   "id": "plaster_stone_wall_02",
+   "size_mm": [
+    2119.999885559082,
+    2119.999885559082
+   ]
+  },
+  {
+   "id": "plastered_wall",
+   "size_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+   ]
+  },
+  {
+   "id": "plastered_wall_02",
+   "size_mm": [
+    2229.999542236328,
+    2229.999542236328
+   ]
+  },
+  {
+   "id": "plastered_wall_03",
+   "size_mm": [
+    4000.0,
+    4000.0
+   ]
+  },
+  {
+   "id": "plastered_wall_04",
+   "size_mm": [
+    3199.9998092651367,
+    3199.9998092651367
+   ]
+  },
+  {
+   "id": "plastered_wall_05",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "plywood",
+   "size_mm": [
+    499.999940395355,
+    499.999940395355
+   ]
+  },
+  {
+   "id": "polar_fleece",
+   "size_mm": [
+    273.2870444699951,
+    271.49999141693115
+   ]
+  },
+  {
+   "id": "poly_wool_herringbone",
+   "size_mm": [
+    270.0788548673393,
+    275.70000290870667
+   ]
+  },
+  {
+   "id": "precast_concrete_wall",
+   "size_mm": [
+    1589.999794960022,
+    1589.999794960022
+   ]
+  },
+  {
+   "id": "preconcrete_wall_001",
+   "size_mm": [
+    4000.0,
+    4000.0
+   ]
+  },
+  {
+   "id": "preconcrete_wall_001_long",
+   "size_mm": [
+    4000.0,
+    4000.0
+   ]
+  },
+  {
+   "id": "quatrefoil_jacquard_fabric",
+   "size_mm": [
+    280.11855714681565,
+    283.80000591278076
+   ]
+  },
+  {
+   "id": "raw_plank_wall",
+   "size_mm": [
+    1870.0001239776611,
+    1870.0001239776611
+   ]
+  },
+  {
+   "id": "raw_wooden_floor_01",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rebar_reinforced_concrete",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rectangular_facade_tiles",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rectangular_facade_tiles_02",
+   "size_mm": [
+    2105.0000190734863,
+    2105.0000190734863
+   ]
+  },
+  {
+   "id": "rectangular_parquet",
+   "size_mm": [
+    2250.0,
+    2250.0
+   ]
+  },
+  {
+   "id": "red_oak_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "red_plaster_weathered",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "ribbed_block_wall",
+   "size_mm": [
+    1901.311993598938,
+    1901.3179540634155
+   ]
+  },
+  {
+   "id": "ribbed_concrete_wall",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "ribbed_corduroy",
+   "size_mm": [
+    266.40417517521894,
+    266.69999957084656
+   ]
+  },
+  {
+   "id": "romantic_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "roof_planks",
+   "size_mm": [
+    1500.0001192092896,
+    1500.0001192092896
+   ]
+  },
+  {
+   "id": "rosewood_veneer1",
+   "size_mm": [
+    2430.000066757202,
+    2430.000066757202
+   ]
+  },
+  {
+   "id": "rosewood_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "rough_concrete",
+   "size_mm": [
+    1230.0000190734863,
+    1230.0000190734863
+   ]
+  },
+  {
+   "id": "rough_linen",
+   "size_mm": [
+    270.7081392676629,
+    271.29998803138733
+   ]
+  },
+  {
+   "id": "rough_pine_door",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rough_plaster_brick_04",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rough_plaster_broken",
+   "size_mm": [
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "id": "rough_plasterbrick_05",
+   "size_mm": [
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "id": "rough_wood",
+   "size_mm": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "id": "rust_coarse_01",
+   "size_mm": [
+    2199.9998092651367,
+    2200.000286102295
+   ]
+  },
+  {
+   "id": "rusted_shutter",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "rusty_corrugated_iron",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rusty_metal",
+   "size_mm": [
+    1500.0,
+    1500.0
+   ]
+  },
+  {
+   "id": "rusty_metal_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "rusty_metal_03",
+   "size_mm": [
+    1350.0001430511475,
+    1350.0001430511475
+   ]
+  },
+  {
+   "id": "rusty_metal_04",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "rusty_metal_05",
+   "size_mm": [
+    1250.0,
+    1250.0
+   ]
+  },
+  {
+   "id": "rusty_metal_grid",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "rusty_metal_sheet",
+   "size_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+   ]
+  },
+  {
+   "id": "rusty_metal_shutter",
+   "size_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+   ]
+  },
+  {
+   "id": "rusty_painted_metal",
+   "size_mm": [
+    2200.000047683716,
+    2200.000047683716
+   ]
+  },
+  {
+   "id": "sapele_veneer",
+   "size_mm": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "id": "sapele_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "scuba_suede",
+   "size_mm": [
+    285.2202902890041,
+    278.89999747276306
+   ]
+  },
+  {
+   "id": "scuffed_cement",
+   "size_mm": [
+    1619.999885559082,
+    1619.999885559082
+   ]
+  },
+  {
+   "id": "silver_oak_veneer_01",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "silver_oak_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "smoke_speckled_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "smoked_walnut_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "smooth_concrete_floor",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "square_concrete_pavers",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "stained_pine",
+   "size_mm": [
+    900.0000357627869,
+    900.0000357627869
+   ]
+  },
+  {
+   "id": "stair_planks",
+   "size_mm": [
+    1200.0000476837158,
+    1200.0000476837158
+   ]
+  },
+  {
+   "id": "stone_embedded_tiles",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "stretch_poplin",
+   "size_mm": [
+    291.0233241569048,
+    280.8000147342682
+   ]
+  },
+  {
+   "id": "synthetic_wood",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "teak_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "terlenka",
+   "size_mm": [
+    265.70814767607123,
+    266.2999927997589
+   ]
+  },
+  {
+   "id": "terracotta_floor_tiles",
+   "size_mm": [
+    2079.9999237060547,
+    2079.9999237060547
+   ]
+  },
+  {
+   "id": "terrazzo_tiles",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "terry_cloth",
+   "size_mm": [
+    367.0535953781794,
+    363.20000886917114
+   ]
+  },
+  {
+   "id": "velour_velvet",
+   "size_mm": [
+    284.22817052147235,
+    273.499995470047
+   ]
+  },
+  {
+   "id": "waffle_pique_cotton",
+   "size_mm": [
+    280.787176718274,
+    276.8000066280365
+   ]
+  },
+  {
+   "id": "walnut_veneer",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "walnut_veneer_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "washed_grey_oak_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "weathered_brown_planks",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "weathered_peeling_timber",
+   "size_mm": [
+    1100.000023841858,
+    1100.000023841858
+   ]
+  },
+  {
+   "id": "weathered_plank_siding",
+   "size_mm": [
+    1570.0000524520874,
+    1570.0000524520874
+   ]
+  },
+  {
+   "id": "weathered_planks",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "white_maple_veneer",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "white_oak_veneer",
+   "size_mm": [
+    500.0,
+    500.0
+   ]
+  },
+  {
+   "id": "white_planks_clean",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "white_plaster_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "white_plaster_rough_01",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "white_plaster_rough_02",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "white_rough_plaster",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "white_stucco",
+   "size_mm": [
+    1998.0629682540894,
+    1998.0640411376953
+   ]
+  },
+  {
+   "id": "white_stucco_02",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "wood_cabinet_worn_long",
+   "size_mm": [
+    1000.0,
+    500.0
+   ]
+  },
+  {
+   "id": "wood_chips",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "wood_floor",
+   "size_mm": [
+    1699.9996900558472,
+    1699.9996900558472
+   ]
+  },
+  {
+   "id": "wood_floor_deck",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "wood_floor_worn",
+   "size_mm": [
+    1999.9996423721313,
+    1999.9996423721313
+   ]
+  },
+  {
+   "id": "wood_inlaid_concrete_wall",
+   "size_mm": [
+    1700.0000476837158,
+    1700.0000476837158
+   ]
+  },
+  {
+   "id": "wood_peeling_paint_weathered",
+   "size_mm": [
+    761.9999647140503,
+    762.0000243186951
+   ]
+  },
+  {
+   "id": "wood_plank_wall",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "wood_planks",
+   "size_mm": [
+    1499.999761581421,
+    1499.999761581421
+   ]
+  },
+  {
+   "id": "wood_planks_dirt",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "wood_planks_grey",
+   "size_mm": [
+    1500.0,
+    1500.0001192092896
+   ]
+  },
+  {
+   "id": "wood_shutter",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "wood_table",
+   "size_mm": [
+    1000.0,
+    1000.0
+   ]
+  },
+  {
+   "id": "wood_table_001",
+   "size_mm": [
+    1500.0,
+    1500.0001192092896
+   ]
+  },
+  {
+   "id": "wood_table_large",
+   "size_mm": [
+    1550.0000715255737,
+    1550.0000715255737
+   ]
+  },
+  {
+   "id": "wood_table_worn",
+   "size_mm": [
+    549.9999523162842,
+    550.0000715255737
+   ]
+  },
+  {
+   "id": "wood_textured_concrete",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "wood_trunk_wall",
+   "size_mm": [
+    1250.0,
+    1250.0
+   ]
+  },
+  {
+   "id": "wooden_barrel",
+   "size_mm": [
+    1289.9999618530273,
+    1289.9999618530273
+   ]
+  },
+  {
+   "id": "wooden_floor_01",
+   "size_mm": [
+    1988.0001544952393,
+    1988.0001544952393
+   ]
+  },
+  {
+   "id": "wooden_floor_02",
+   "size_mm": [
+    1942.000150680542,
+    1942.000150680542
+   ]
+  },
+  {
+   "id": "wooden_garage_door",
+   "size_mm": [
+    1979.9997806549072,
+    1979.9997806549072
+   ]
+  },
+  {
+   "id": "wooden_gate",
+   "size_mm": [
+    1899.9998569488525,
+    1899.9998569488525
+   ]
+  },
+  {
+   "id": "wooden_panels",
+   "size_mm": [
+    2099.9999046325684,
+    2099.9999046325684
+   ]
+  },
+  {
+   "id": "wooden_planks",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "wooden_rough_planks",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "wool_boucle",
+   "size_mm": [
+    314.78237097288206,
+    390.10000228881836
+   ]
+  },
+  {
+   "id": "worn_concrete_floor",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "worn_corrugated_iron",
+   "size_mm": [
+    1799.9995946884155,
+    1799.9995946884155
+   ]
+  },
+  {
+   "id": "worn_cracked_plaster",
+   "size_mm": [
+    1799.9999523162842,
+    1799.9999523162842
+   ]
+  },
+  {
+   "id": "worn_mossy_plasterwall",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "worn_planks",
+   "size_mm": [
+    1400.0000953674316,
+    1400.0000953674316
+   ]
+  },
+  {
+   "id": "worn_plaster_wall",
+   "size_mm": [
+    1800.0000715255737,
+    1800.0000715255737
+   ]
+  },
+  {
+   "id": "worn_shutter",
+   "size_mm": [
+    1370.0000047683716,
+    1370.0000047683716
+   ]
+  },
+  {
+   "id": "worn_tile_floor",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "yellow_plaster",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  },
+  {
+   "id": "yellow_plaster_02",
+   "size_mm": [
+    2000.0,
+    2000.0
+   ]
+  }
+ ],
+ "maps": [
+  "abandoned_bakery",
+  "abandoned_construction",
+  "abandoned_factory_canteen_01",
+  "abandoned_factory_canteen_02",
+  "abandoned_games_room_01",
+  "abandoned_games_room_02",
+  "abandoned_garage",
+  "abandoned_greenhouse",
+  "abandoned_hall_01",
+  "abandoned_tiled_room",
+  "abandoned_workshop",
+  "abandoned_workshop_02",
+  "acoustical_shell",
+  "adams_place_bridge",
+  "aerodynamics_workshop",
+  "afrikaans_church_interior",
+  "aft_lounge",
+  "aircraft_workshop_01",
+  "anniversary_lounge",
+  "art_studio",
+  "artist_workshop",
+  "auto_service",
+  "autoshop_01",
+  "ballroom",
+  "bank_vault",
+  "basement_boxing_ring",
+  "bathroom",
+  "bell_tower",
+  "bellapais_abbey_cloister",
+  "billiard_hall",
+  "birbeck_street_underpass",
+  "blender_institute",
+  "blinds",
+  "blocky_photo_studio",
+  "blue_photo_studio",
+  "boiler_room",
+  "boma",
+  "brown_photostudio_01",
+  "brown_photostudio_02",
+  "brown_photostudio_03",
+  "brown_photostudio_04",
+  "brown_photostudio_05",
+  "brown_photostudio_06",
+  "brown_photostudio_07",
+  "burnt_warehouse",
+  "bush_restaurant",
+  "cabin",
+  "carpentry_shop_01",
+  "carpentry_shop_02",
+  "castle_zavelstein_cellar",
+  "cave_wall",
+  "cayley_interior",
+  "chapel_day",
+  "childrens_hospital",
+  "christmas_photo_studio_01",
+  "christmas_photo_studio_02",
+  "christmas_photo_studio_03",
+  "christmas_photo_studio_04",
+  "christmas_photo_studio_05",
+  "christmas_photo_studio_06",
+  "christmas_photo_studio_07",
+  "church_meeting_room",
+  "church_museum",
+  "church_museum_table",
+  "church_stairway",
+  "cinema_hall",
+  "cinema_lobby",
+  "circus_arena",
+  "climbing_gym",
+  "colorful_studio",
+  "combination_room",
+  "comfy_cafe",
+  "concrete_tunnel",
+  "concrete_tunnel_02",
+  "country_club",
+  "cowboy_town_hall",
+  "cowboy_town_saloon",
+  "creepy_bathroom",
+  "crossfit_gym",
+  "cyclorama_hard_light",
+  "dancing_hall",
+  "de_balie",
+  "debris_basement_corridor",
+  "decor_shop",
+  "distribution_board",
+  "drachenfels_cellar",
+  "dresden_station_night",
+  "empty_play_room",
+  "empty_warehouse_01",
+  "empty_workshop",
+  "en_suite",
+  "entrance_hall",
+  "events_hall_interior",
+  "ferndale_studio_01",
+  "ferndale_studio_02",
+  "ferndale_studio_03",
+  "ferndale_studio_04",
+  "ferndale_studio_05",
+  "ferndale_studio_06",
+  "ferndale_studio_07",
+  "ferndale_studio_08",
+  "ferndale_studio_09",
+  "ferndale_studio_10",
+  "ferndale_studio_11",
+  "ferndale_studio_12",
+  "fireplace",
+  "floral_tent",
+  "garage",
+  "gear_store",
+  "georgentor",
+  "glass_passage",
+  "glasshouse_interior",
+  "graaff_reinet_groote_kerk",
+  "graffiti_shelter",
+  "gym_01",
+  "gym_entrance",
+  "hall_of_finfish",
+  "hall_of_mammals",
+  "hamburg_hbf",
+  "hangar_interior",
+  "hayloft",
+  "hikers_cave",
+  "historic_cloister_passage",
+  "hospital_room",
+  "hospital_room_2",
+  "hotel_room",
+  "indoor_pool",
+  "industrial_pipe_and_valve_01",
+  "industrial_pipe_and_valve_02",
+  "industrial_wooden_attic",
+  "industrial_workshop_foundry",
+  "interior_construction",
+  "kart_club",
+  "kiara_interior",
+  "lapa",
+  "large_corridor",
+  "leadenhall_market",
+  "lebombo",
+  "lookout",
+  "lythwood_lounge",
+  "lythwood_room",
+  "machine_shop_01",
+  "machine_shop_02",
+  "machine_shop_03",
+  "marry_hall",
+  "metro_noord",
+  "metro_vijzelgracht",
+  "mirrored_hall",
+  "missile_launch_facility_01",
+  "modern_bathroom",
+  "monkstown_castle",
+  "monochrome_studio_01",
+  "monochrome_studio_02",
+  "monochrome_studio_03",
+  "monochrome_studio_04",
+  "moon_lab",
+  "mosaic_tunnel",
+  "museum_of_ethnography",
+  "music_hall_01",
+  "music_hall_02",
+  "mutianyu",
+  "neon_photostudio",
+  "newman_cafeteria",
+  "newman_lobby",
+  "newman_locker_room",
+  "old_apartments_walkway",
+  "old_bus_depot",
+  "old_depot",
+  "old_hall",
+  "old_room",
+  "outdoor_chapel",
+  "parking_garage",
+  "paul_lobe_haus",
+  "pav_studio_01",
+  "pav_studio_02",
+  "pav_studio_03",
+  "penguin_museum",
+  "peppermint_powerplant",
+  "peppermint_powerplant_2",
+  "phone_shop",
+  "photo_studio_01",
+  "photo_studio_broadway_hall",
+  "photo_studio_loft_hall",
+  "photo_studio_london_hall",
+  "pillars",
+  "pine_attic",
+  "poly_haven_studio",
+  "pretville_cinema",
+  "provence_studio",
+  "pump_house",
+  "reading_room",
+  "reinforced_concrete_01",
+  "relax_inn_seaview_suite",
+  "rostock_arches",
+  "rostock_laage_airport",
+  "royal_esplanade",
+  "school_hall",
+  "school_quad",
+  "sculpture_exhibition",
+  "sepulchral_chapel_basement",
+  "sepulchral_chapel_rotunda",
+  "short_tunnel",
+  "skylit_garage",
+  "small_cathedral",
+  "small_cathedral_02",
+  "small_cave",
+  "small_empty_house",
+  "small_empty_room_1",
+  "small_empty_room_2",
+  "small_empty_room_3",
+  "small_empty_room_4",
+  "small_hangar_01",
+  "small_hangar_02",
+  "small_workshop",
+  "smelting_tower_interior",
+  "solitude_interior",
+  "squash_court",
+  "st_fagans_interior",
+  "storeroom",
+  "story_studio_01",
+  "story_studio_02",
+  "story_studio_03",
+  "story_studio_04",
+  "story_studio_05",
+  "studio_country_hall",
+  "studio_kominka_01",
+  "studio_kominka_02",
+  "studio_kominka_03",
+  "studio_kominka_04",
+  "studio_kontrast_01",
+  "studio_kontrast_02",
+  "studio_kontrast_03",
+  "studio_kontrast_04",
+  "studio_small_01",
+  "studio_small_02",
+  "studio_small_03",
+  "studio_small_04",
+  "studio_small_05",
+  "studio_small_06",
+  "studio_small_07",
+  "studio_small_08",
+  "studio_small_09",
+  "studio_wizja_01",
+  "studio_wizja_02",
+  "studio_wizja_03",
+  "subway_entrance",
+  "sundowner_deck",
+  "surgery",
+  "teufelsberg_inner",
+  "teufelsberg_lookout",
+  "thatch_chapel",
+  "theater_01",
+  "theater_02",
+  "trekker_monument",
+  "tv_studio",
+  "unfinished_office",
+  "unfinished_office_night",
+  "university_workshop",
+  "ushaka_sea_world_aquarium",
+  "veranda",
+  "vestibule",
+  "vintage_measuring_lab",
+  "voortrekker_interior",
+  "vulture_hide",
+  "warm_bar",
+  "warm_reception_dinner",
+  "warm_restaurant",
+  "warm_restaurant_night",
+  "whale_skeleton",
+  "white_chapel",
+  "white_home_studio",
+  "white_studio_01",
+  "white_studio_02",
+  "white_studio_03",
+  "white_studio_04",
+  "white_studio_05",
+  "white_studio_06",
+  "witsand_woolshop",
+  "wooden_lounge",
+  "wooden_studio_01",
+  "wooden_studio_02",
+  "wooden_studio_03",
+  "wooden_studio_04",
+  "wooden_studio_05",
+  "wooden_studio_06",
+  "wooden_studio_07",
+  "wooden_studio_08",
+  "wooden_studio_09",
+  "wooden_studio_10",
+  "wooden_studio_11",
+  "wooden_studio_12",
+  "wooden_studio_13",
+  "wooden_studio_14",
+  "wooden_studio_15",
+  "wooden_studio_16",
+  "wooden_studio_17",
+  "wooden_studio_18",
+  "wooden_studio_19",
+  "workshop",
+  "wrestling_gym",
+  "yaris_interior_garage",
+  "yoga_room",
+  "zwartkops_pit"
+ ],
+ "files_hash": {
+  "abandoned_bakery": "d81af70dd51ebb704af086506e0a9b92bb5d7b84",
+  "abandoned_construction": "9b5234b7b542338dc1417777e201af47fcf425e8",
+  "abandoned_factory_canteen_01": "79ab636cb90285630b5278d509b1137806fcf369",
+  "abandoned_factory_canteen_02": "c186a385e5f3b954863f193f657656bdbd33f9b4",
+  "abandoned_games_room_01": "8125de0ee02bd720742cf55684ce798014ce9c33",
+  "abandoned_games_room_02": "55895e45eb90f0a8568eccdda3fff11590a68657",
+  "abandoned_garage": "25efa99b2ce075a9234887285b031b9d75223e92",
+  "abandoned_greenhouse": "7c8dd04baa52d796b042460b63d2399d9eac3aed",
+  "abandoned_hall_01": "bc2eb5a43b0d5d71395e1034e087f22b0278a26c",
+  "abandoned_tiled_room": "c06d205bea1abd4c8e15337733462703bf8c8cf6",
+  "abandoned_workshop": "75a54728474138e2ea2bd631bc0729cb18d217cb",
+  "abandoned_workshop_02": "1f93e0b9c36fc23a7dd51b2249053cf37a574e56",
+  "acoustical_shell": "6925f79472cac79e681026ae103fbf20974de712",
+  "adams_place_bridge": "da3a5c37a210c3840f5556254134f4d6b188cf82",
+  "aerodynamics_workshop": "93c48dd1f1560d967576c0468e24f85552183250",
+  "afrikaans_church_interior": "c352a756d89d1a1c213525e020bd38642da779b7",
+  "aft_lounge": "9217d58260ddad9aca4e813ec82fade5fc2969dc",
+  "aircraft_workshop_01": "aa5eff5ed9fdc07b2b41897dedb7f70eb38f8651",
+  "american_walnut_veneer": "807d85949308d6470af0a0beff79bf47b415ae95",
+  "angli_veneer": "7f5dc005a4c8d5d16e80de80ed5e7e327d070f53",
+  "anniversary_lounge": "185de1e23d0df5735cbafea1993c63397a44a47d",
+  "anti_slip_concrete": "6cb6548b7d539a2af92acae83c8943a7140ed444",
+  "art_studio": "cc3a9d5b385feae59d65fcf6071f85b20440bb9f",
+  "artist_workshop": "88f58440c2f465140c91bb847a628e2f7b602e94",
+  "ash_veneer": "190feb85ae9a2599356c54da42fc9afc6b987a1e",
+  "auto_service": "6b957048541116362b8caedb9837d8a2aef9d6bf",
+  "autoshop_01": "af0f674cba31a40e7ddd48db6dd9779d6508b146",
+  "ballroom": "6bacfadd9630987bf4871c04788bf5dc22720d9d",
+  "bamboo_veneer": "46dcc3c1d11485379d50dfd8d52b219cdc7e9e07",
+  "bamboo_wall": "e7618c1642ed58071aede8574f82d44ddcd55a12",
+  "bamboo_wall_02": "9826a20a321f548b7a9d7aa099226e9feca1035a",
+  "bamboo_wall_03": "f883f778f86efaa5316da297cd97b8775c470839",
+  "bank_vault": "be00cbb1c06e34056a9f85d4a9b4f167024e84ef",
+  "basement_boxing_ring": "9f7c6c9d331a89e2516cc3346e711e2247e561ef",
+  "bathroom": "22664b5b9f8f63dd2da5be4482ec91e3fa94869b",
+  "beam_wall_01": "3c55885d54f5724eb13cd7528a880a73b46d90ca",
+  "beige_wall_001": "66328da3fac4865f84ac4bb6f296fe282e734ea5",
+  "beige_wall_002": "d904663c1d86c6cb623e77391ca04fba433a0923",
+  "bell_tower": "200ee6ccdd961fd601c8d9694c601e1bfa90df4d",
+  "bellapais_abbey_cloister": "a094f68c7bc9e8965769987de1a40293a15ec15d",
+  "bi_stretch": "ca5f42cc7120e050c92b7285ee1de9a631897c6b",
+  "billiard_hall": "8d8ab63e422d8e38e131ded21cbd664310792f77",
+  "birbeck_street_underpass": "ba0b0f0d46a8197e705e822a6f7d365004970613",
+  "black_oak_veneer": "4809af52cb5437c77d1e4da4e830de6973f468e3",
+  "black_painted_planks": "1347c9d6d6753c345540677e14a92818129c703f",
+  "black_walnut_veneer_01": "e33dd7fe9accc9b2dd18fd02647689a3a9b0358c",
+  "black_walnut_veneer_02": "32ab1e934a1c79adc646650aae9cf9636363b19e",
+  "black_walnut_veneer_03": "e60d766a5f51e6a4a7edad2cb2291341b22b9859",
+  "blender_institute": "62d113c7f67a8c8bdd867ebf1cbb14ca18d5566e",
+  "blinds": "77e15b4ea4a6f72c152b339dc3d06d67aa73cbf3",
+  "blocky_photo_studio": "692b04d1184b22c8ca4d7e409232be24f8febc87",
+  "blue_metal_plate": "37d120553f33bcc1db86a58a32f9159f06dfe329",
+  "blue_painted_planks": "fccf84d698f324f14855fa76ffe42707316a4ef2",
+  "blue_photo_studio": "5025f894d2b1140cd239203f3edb8e9b3f2204cb",
+  "blue_plaster_wall": "5755d43ca9f68ae11d8b2865774901c557796020",
+  "blue_plaster_weathered": "056e36148fa19d3ab040aa65914c11ecff3bebcf",
+  "boiler_room": "b6177661f9456737ec10ecb39bb61f1f4efda3c9",
+  "boma": "2aa11c0c7a82d729c5532f348a90634a479533fb",
+  "brown_floor_tiles": "62bd8dd15a6650e1472169aa9a83de5c05b4de5b",
+  "brown_leather": "b9a9a4129b9cec6e01f3ba38eee9bd342e1bac19",
+  "brown_photostudio_01": "0754a9afc133bdc706601d12073eba22c4e50514",
+  "brown_photostudio_02": "35b637b40bd4c33b1fdb3162a19b55b2a275d749",
+  "brown_photostudio_03": "bfd429c80d12b1c059a60c27b154bb09e70fe135",
+  "brown_photostudio_04": "1d9978127d9472426c13eb3f4fe84d91b13574d8",
+  "brown_photostudio_05": "ac1480353d35d3b4d1c86a5e990a4e41addc849f",
+  "brown_photostudio_06": "9783ddccfca27787242863583caad69cb20a9e02",
+  "brown_photostudio_07": "4acd588b8e34fb7baff28821eac191c9f61c7268",
+  "brown_planks_03": "dc9ddbd1646f29747e9571f5bf7abd7a28975a80",
+  "brown_planks_04": "08a09050e5a08135fe1ed0478d437f34f5890f1b",
+  "brown_planks_05": "3a384bc4db4ae58dd9c60105ae4b88adfac270af",
+  "brown_planks_07": "d3e3f58cbf718d2d3b87844317699cb9bf3966c4",
+  "brown_planks_08": "815560354f3c580552226b91a08c65508f38df72",
+  "brown_planks_09": "c6eaecb296b2bc716c2b101e04357e2c01edf24e",
+  "brushed_concrete": "2274ffd02c42d765d335c85e9067398253d6b45e",
+  "brushed_concrete_03": "1c89b458ae4b06e5a879b1e3f29d8ae0c7266203",
+  "brushed_concrete_04": "c38a11c7f36bac3678d8b0e0bbd41395e8521841",
+  "brushed_concrete_2": "1d00f56534971001f7f99d12209cd2685d7024c0",
+  "burnt_warehouse": "36adee451bd25dd1d8482ce29e87498619bd04c8",
+  "bush_restaurant": "dcb5fa3c85a85956ae0a55a7e8f95bd45b6396ec",
+  "caban": "3b99bf29cd53f14eeb68c0065ff23b8e5f83a6d1",
+  "cabin": "fa5f35b60d624e579facabfc95584b796088beed",
+  "carpentry_shop_01": "d02a198ef3f4e9727d540c6d386bb69fb975445e",
+  "carpentry_shop_02": "ed7f29254afc82db97c799b70a7ab0a363534baf",
+  "castle_zavelstein_cellar": "93aa45dc6683cf23d82621a7f6eae34edb25b738",
+  "cave_wall": "82f8b75d0dc2d2103462b767581305c39a63156f",
+  "cayley_interior": "22df992763e27c67d789aea034249ef165a97f16",
+  "chapel_day": "fcd64bf3f6602de95689e5b0b243b2ce931097fa",
+  "checkered_pavement_tiles": "4e77026e2a69f31aa3ce40ce35a908665c2a5e5c",
+  "cherry_veneer": "34b7a58a2640897582b19cbad1539a54846614a9",
+  "childrens_hospital": "3e9f25c3751af6e4a28acce3fd8749cf495c8d4f",
+  "chipped_concrete": "8e9823439fe8c05156c97078f95b26142978ec36",
+  "christmas_photo_studio_01": "d111a7007cca206ad9c078aaf8a9b867994131c2",
+  "christmas_photo_studio_02": "b92e31734d592c941405ccdac8599b42bb2eddcd",
+  "christmas_photo_studio_03": "23566257781e4c183dc530c6804eb5ddd8dcf7c2",
+  "christmas_photo_studio_04": "4084a110099d1e7a734c4a67625218a5b3801551",
+  "christmas_photo_studio_05": "02833b133da7f792a51eff02b0e433a26acdc362",
+  "christmas_photo_studio_06": "1c68de5623168dbb579212055484097409fd77da",
+  "christmas_photo_studio_07": "1830dcf9c6cfdeb4c80ac1048a6c16c37871dfbb",
+  "church_meeting_room": "f8787b0e15eaf786f3e4db54cde5461b597adca1",
+  "church_museum": "e7814db20e5704581518f51310b44bd742c15d61",
+  "church_museum_table": "01050fdf2c437549050a7285542e41534a94fe14",
+  "church_stairway": "b60ebdd58cbcb68a51b6259c360594f7302ec4e4",
+  "cinema_hall": "956a97f719ac2cc36c399cae987990c6d76d520d",
+  "cinema_lobby": "a34b6a60e6d669f0cc3a5ea6708d4f0baf5179ca",
+  "circus_arena": "57e62c376fe5a8b4d07b66eb484299160da5fa27",
+  "clay_floor_001": "b01a7c6af96abd22c885b08dba15d3ccef901896",
+  "clay_plaster": "bef2f39d8ae0254580906888023f2e3b58e50059",
+  "climbing_gym": "26e97d788f676502017754d88e0c5aceeee58e80",
+  "climbing_wall_02": "540de16e49d681954ae353b9ac3d447fecddc8fc",
+  "coated_pine": "20f1804d76ee52164de77e26096f414debe0cb16",
+  "coated_pine_02": "5864e08b4aa72416c6552b6c2d714f9690c857e9",
+  "colorful_studio": "5276cc1fed1a837dc6177700114c4bc0b0422911",
+  "combination_room": "27502bab113e66f5aad064a02862a8f8d71a851a",
+  "comfy_cafe": "d3f91c56a4b2cd7dd62a0db071b04390f6325409",
+  "concrete": "3bb59b6818bb5d9bd9134368b6647a6f60173723",
+  "concrete_block_wall": "644bfae9b200347661789b84af437c8ce6f2e957",
+  "concrete_block_wall_02": "3b0b4119072147f488130d38a362de8c492dc072",
+  "concrete_block_wall_03": "411075382f56e63133cd6af37c3bec78ec2f6503",
+  "concrete_debris": "5d84bb0ab4e9ed647dbcbb1d12a44a8db6ca32e2",
+  "concrete_floor": "3e24caf1e8e1de5b0cb430b92215d9809422c9be",
+  "concrete_floor_01": "dd25145843a1f743897b3188e42822705db331e6",
+  "concrete_floor_02": "b047f5c1c115638de280913cdfb646c35048e503",
+  "concrete_floor_damaged_01": "d42173ff173e53a23dd46d6b5235761ae39981ed",
+  "concrete_floor_painted": "d5f4bbae7e8cd140a90ef44ad5e76494f42fbd16",
+  "concrete_floor_worn_001": "e3d93fd423c3db5bbc000a930cc8b9d770187ce4",
+  "concrete_floor_worn_02": "f78e80877f2fbc4909efe126798ce38f7dac27e9",
+  "concrete_layers": "c737fcdd11f8fb990db499c69027ab845279b47f",
+  "concrete_layers_02": "bc64b57462d7f4ada82bcda31d30209ea56af2e2",
+  "concrete_moss": "06e150cbaace0460740cf8a174c2133fddb509f8",
+  "concrete_panels": "ef5c4ba919c37bb111e4bd7ea4805ae3c754f102",
+  "concrete_pavement": "13659c72c1314d12b0c5cd809f89ccc9fec09cbf",
+  "concrete_pavement_03": "42f98717ea51090ed7d0a0dcd72e27108fff63e7",
+  "concrete_pavers_02": "cc211bd1a155d1bbd1edaa8b8f611ee4d7b7aa81",
+  "concrete_pavers_03": "8871e8a85501731c6c199a3f17c23ab78e234a6d",
+  "concrete_slab_wall": "23b2acf2e313951505ad4259bc6b9aa0941b37ef",
+  "concrete_slab_wall_02": "2e4642ccad275deb5eb649f13a91778cdcfbaf22",
+  "concrete_tile_facade": "45d2670b812594b68b8b90b5a0fa94252c50bce0",
+  "concrete_tiles": "ea0a57db6962307678fae92f42563e81214c18dd",
+  "concrete_tiles_02": "757bb94eddbc082d1b92cd46dfed1428d51871a0",
+  "concrete_tunnel": "775194ec96c49453080fb737f4df4a41d99a272c",
+  "concrete_tunnel_02": "df767099515ccfff8f33a2f72954addd004856fe",
+  "concrete_wall_001": "53b83b41540848b6d4ee0370df3110079edd69ef",
+  "concrete_wall_003": "3ed549016391b1c6c6ffc9ec8a250ed3eff69097",
+  "concrete_wall_004": "259e8b2759d2524af008c5df1505eddd7df3b0ba",
+  "concrete_wall_005": "5187308ed58adaf1dbfdc1350eee76478dafdad0",
+  "concrete_wall_006": "a385d018de460aaa340cf2dff49b1651c69273b8",
+  "concrete_wall_007": "c5e1c8435799f08d174a94c5e73d43e955572a10",
+  "concrete_wall_008": "d77307121f21d7ce51b194dcc7456117afe03dd4",
+  "concrete_wall_009": "aa0ca0dda97572dbc41eac0b2942320a9163d928",
+  "container_side": "709515aa6952ffabfdf1d2238d89607f72378af7",
+  "coral_fort_wall_02": "b279820778f1b159379f1ff72e31731dc6864084",
+  "corrugated_iron_02": "8c9a1acc82e561a5f13ecff80add1908fd1b6e90",
+  "corrugated_iron_03": "a4cea9517f13893e33d55a868f722ccc189f2b19",
+  "cotton_jersey": "de468d9c53b8a1aaa40a37664f778bb44f9effdf",
+  "country_club": "e7c5f394671a09ce02a1110008da5f16e51c832b",
+  "cowboy_town_hall": "8a0ca0a08f98dca1cf7c6f2b5863d2d22a20a862",
+  "cowboy_town_saloon": "b2effebf74d7e5dc47fa1a512c4506b88e5a13c8",
+  "cracked_concrete": "208c5ab7dd2547d92418ebf73cca1efed0e4a338",
+  "cracked_concrete_02": "5aeac9c2172ccc0952f754f8afc7c4a2972c2510",
+  "creepy_bathroom": "dcfe7c761c8d60ab19f2dc5fbc90887b16d58f98",
+  "crepe_georgette": "c9a102c977d0160cdcecddc00feb0bc5a643a147",
+  "crepe_satin": "ed195e55fe094dcf7d4e58ebafb8f8e57af9ee19",
+  "crossfit_gym": "558f8213c9cc52395c3557f2f7ca2fc134e56e0f",
+  "cyclorama_hard_light": "4644eb965b0d87f744d218a6bf407b86ee2e543f",
+  "damaged_concrete_floor": "265b5d69e8dd9fb1f7c65d37554eb4f98f230ab9",
+  "damaged_concrete_floor_02": "0cfecd57a7e333745dfbdce68a959510d47e9cc1",
+  "damaged_concrete_floor_03": "d232ef57b738a106a17161b45dfa0b1f3eaca162",
+  "dancing_hall": "1f353cf41d97f61e12282e04b439fcff0ddc4493",
+  "dark_paneled_wood": "d3c970a2009adb3906630cd4c71cf9b70e6758f8",
+  "dark_planks": "ca20bf0a2ad911df1033d471491e1a3f1bf37e1d",
+  "dark_wood": "889d13adefdcdcdd144068d2c22998ae47e7c777",
+  "dark_wooden_planks": "42512df3eee6d0b71aa081d3f64ba6497b7f60d7",
+  "de_balie": "3619aceaf886cdf07ecc8ef902d4ef346d1a4ef8",
+  "debris_basement_corridor": "09be70d27b596451f4e590f336f246253626befe",
+  "decor_shop": "df6683ddb9e13f68c67c4f977326312978412326",
+  "denim_fabric": "96b7861fe6bf60dcc6cd7f46f471123cb07c1e2a",
+  "denim_fabric_03": "8b690e4eb5ac56316f9e211272ed85e9e2e00a77",
+  "denim_fabric_04": "9a2c7f5d957f42eac87ea09c3d8c32973ab2c171",
+  "denim_fabric_05": "8a70b647ed4bdda38dd93d4d68e225418bc21f21",
+  "denim_fabric_06": "391cf3b8d04fbcd5f2e111885c3c333d03ce982b",
+  "denmin_fabric_02": "414e6d5d95efbd5f4215418985a6a0c63c1bf3ad",
+  "diagonal_parquet": "a9d2b3ba9e8401bffec088d4e64159812cc188e4",
+  "diamond_concrete_pavers": "106ffd83a7f2328849481f87cffdd80465bb00a1",
+  "dirty_carpet": "5a10cbdb900933c85bebdd7abc6efe94bf5caa36",
+  "dirty_tiles": "385002cf82c5f6fd39f376c5015a900f5e6c666d",
+  "distressed_painted_planks": "51f3f472504af5725bcca0b140ecfe9b574786e0",
+  "distribution_board": "4b665779100acfd669cb4bf66cf01530f9b21317",
+  "drachenfels_cellar": "b9bf4f6ae151874b8be5c323ad0d37991f347601",
+  "dresden_station_night": "f5ce6ef5551030de7cff798e06f02e25ff0efb77",
+  "embedded_plank_flooring": "60d9c22331181661eb7a4226b138b0410bcff944",
+  "empty_play_room": "1f8afb94b1a8b5cbf44a8568f427fb9dee33c9f5",
+  "empty_warehouse_01": "7e10341dec13cd2b0992c0b0c179458f55bf457e",
+  "empty_workshop": "49bcce8cfa1b16231c9ac76e4b832b20033aedfc",
+  "en_suite": "7bfb372dcd17d6389f495889724ad4babc797a23",
+  "entrance_hall": "34b5e20a81ea9a11758347af201d7d4bcf42c933",
+  "european_walnut_veneer_04": "b277761fb3a5773f4b94be188eb03e14525d1e55",
+  "european_walnut_veneer_05": "c65bebc590934cfa2e1b0f0fa95f329bc2124dfb",
+  "events_hall_interior": "32c4df979d6c19150959b87d0dd2ed14b5334638",
+  "exterior_wall_cladding_03": "8ccaa6cf07aa56f915c80e665420c8cccd1f3669",
+  "fabric_leather_01": "1ffb69f738b865a70bcff2bb110ea9b3814883c5",
+  "fabric_leather_02": "bf7a36ee9fa03ad746b3646b5e6306489a7d11d1",
+  "ferndale_studio_01": "7fa01aee9dc7a63921ad9b61a1e1af1a0d92ad65",
+  "ferndale_studio_02": "d8e7dea9c704a0666eba24563826fae43f025bf1",
+  "ferndale_studio_03": "ebf6dc8b7dbf1bb66f19e79df90fc5b04cbd9d15",
+  "ferndale_studio_04": "8d9b079cf4b3a86403a7fba7019e6d3256836dc3",
+  "ferndale_studio_05": "26ecfcc2c75a4b5e56be1c68d5c19d74ffe0cbdb",
+  "ferndale_studio_06": "7c710f887b909bb1b6d769cd218022dfaafcc42a",
+  "ferndale_studio_07": "85691b43e410f4516687282b50829a2e1017d9fa",
+  "ferndale_studio_08": "8d51c36d40302e291974436d9adb8de188309da1",
+  "ferndale_studio_09": "e14de256c20610943ea7614f3f49e3902927af8c",
+  "ferndale_studio_10": "7b19a2ea07aed382e661b3b3934a4999361715a5",
+  "ferndale_studio_11": "af2cad234ffc77782929358b1637a06df193fe18",
+  "ferndale_studio_12": "1e8ca46807041112ff47a0aab2b2c03c415334f1",
+  "fine_grained_wood": "955d8311658fa7b5a5e5d081f3b6c7e73b876087",
+  "fireplace": "d97c76f1d52752eeafcc27170ea7f6f907fa208d",
+  "flamed_black_veneer": "9d0c1bc0933f519848dbe60feb1de40e54622e2f",
+  "floral_jacquard": "85ce792736452bdf8f584d4dbc2dc559b3160018",
+  "floral_tent": "834c4d884e8f82819740ed0a9d7ed7fce23776a9",
+  "garage": "50b222ecea3c7b919f7b7617ebd3be6b844c5b30",
+  "garage_floor": "baf7611722fdc79ec8b730af8fbda14e2494b013",
+  "gear_store": "140a522bf8fedca2ae99a76c69d6acad63fd1bbd",
+  "georgentor": "8670689360cbc1257cb1b23f8fd01e1fe0736f7f",
+  "gingham_check": "4cc4c50cf2d19fff4d943642992880f85240256c",
+  "glass_passage": "fe05deb1bf2ab219d80d2b46eb40dead252657e9",
+  "glasshouse_interior": "1f39643a261d0471cc104727c0dec64bf0b275d3",
+  "graaff_reinet_groote_kerk": "d4358fdfe7782304d1c5f0368bf931987205e0a3",
+  "graffiti_shelter": "695e19ebfd1521f98098d645b322c651635ab24c",
+  "granite_tile_03": "08d41e4cbee63de142b19caa392247f0e441baa3",
+  "granular_concrete": "f732484dd86604392cb3c588724a88b1c7787ec1",
+  "gravel_concrete": "b29a9c8ae6f9b70d7ee7d774c1952ca11cf63c5b",
+  "gravel_concrete_02": "77f102b55e9c42b706da9a61cfd0e688a34fb08e",
+  "gravel_concrete_03": "19b25602548875bf68347636407538922bcebef7",
+  "gravel_concrete_04": "7207731b077be96e71b4bf548b0bc8b3bbafef15",
+  "gravel_embedded_concrete": "6d9294be6494fc3fd1f4d685a3c47ac61a888f5b",
+  "gravel_embedded_concrete_02": "dbcb0fa372b96d0282113cb56b42bab201ed34c1",
+  "green_metal_rust": "fd6cc162a0eb0eb8e0e2fb4d7f1b977dda4626b3",
+  "green_rough_planks": "c6c2adb15fb7213d944a8361ffebf5a458d3931d",
+  "grey_cartago_01": "60b4fc0757b520c9bda38b49b6f82e1545658b4a",
+  "grey_cartago_03": "3168c856a12a1ee8b309ebbdacc307ebc5fbff2c",
+  "grey_lati_veneer": "dc47fdb62f24f324f600c99ffd024139edb5bd03",
+  "grey_oak_veneer_01": "14a424edf4be5e4db25e765de36e97ed78baba8e",
+  "grey_oak_veneer_02": "ac16c40f8eaa53bcbf8d25ca9b9301519188322b",
+  "grey_plaster": "a50b917a248abd0044b4c81bd68baa02d6584b66",
+  "grey_plaster_02": "71f56e46aa453868d2b2c9896d199f230d80ebac",
+  "grey_plaster_03": "20506e1b1e1659b487f4790b0cb76522683c40a4",
+  "grooved_concrete_driveway": "7f68cb1ebbcea63f7b0d3f34d2f5997f82186447",
+  "gym_01": "3772c21789510b20bd4fe54a82f6cecd8228fe6e",
+  "gym_entrance": "54cfe3b5a8688385c2c79d47aadb03cc96ac5503",
+  "hacked_concrete": "3e63535994ef1a2ddc9dea35faba0a6a5cb4ddb8",
+  "hall_of_finfish": "5590570c981cf1082e67ef6bde61c189b2cb2a6d",
+  "hall_of_mammals": "9e873bee6df2050e6b961a0a3b11930b8819b994",
+  "hamburg_hbf": "ec0970a421ea03f070e0f1fc32e99664ac446151",
+  "hangar_concrete_floor": "feda9a30b18650fdd15ab745a3f0c139e7c05108",
+  "hangar_interior": "e0fe7b3ace44e019f018e191522bd9eb6cd86e2e",
+  "hayloft": "b0c5fddbf1cd45b48aaa36c7f3e5c80e32109ffc",
+  "herringbone_concrete_tile": "29afbb0aabc5ed2092af9d545a66b1f7602a11b3",
+  "herringbone_concrete_tile_02": "2504660a2aceefd0dd77268732b4ecf8b5669d86",
+  "herringbone_concrete_tile_03": "b74076395ba2a4f9c0e252078d5b3bfbdbd08999",
+  "herringbone_parquet": "4bdcf23af4b65d7983d801dc3b2ba4e7c4c387ca",
+  "hessian_230": "d079bb37a6f74d60f94f1d05ddecfe71e1541c4c",
+  "hessian_380": "3965e4ecb1f5357d7678af8153cd4de69e6053fc",
+  "hexagonal_concrete_paving": "81ec540e255e21dc14cffafdf0189939adbd2b40",
+  "hikers_cave": "ed575a1a29028e4c7e2ad7380aaaa327b65074d1",
+  "hinoki_planks": "d9ce03e75ea9e1aae0da96b190c3ceed77bfc876",
+  "historic_cloister_passage": "1b0e30ba8604d7865e495584e5245c5391544e35",
+  "hospital_room": "352d63dedfcbac5507b381c146e65ddea1e3fde8",
+  "hospital_room_2": "09cf275c9b82f338147e3651990905884c6c2f30",
+  "hotel_room": "25f820d7462539e0cce7ec32a4a452b561af938f",
+  "indoor_pool": "3e7ca6240027c3528efb23058d6b855f1d92e172",
+  "industrial_pipe_and_valve_01": "7612a767c9758376e000afdb52e884909f38d50b",
+  "industrial_pipe_and_valve_02": "23bf9ed78f4971d04315799a3122a335e83c76f3",
+  "industrial_wooden_attic": "4e105d8058e60c7a3fa2f09430c8dfa8f225df3c",
+  "industrial_workshop_foundry": "3353c78f743e53a70c8228eab121a0f52f27a9dd",
+  "interior_construction": "3c5fa38c06bc542873d147a453a4718779e592df",
+  "interior_tiles": "2572aac325742047c9cf5ac676685699d94eaf0c",
+  "interlocking_concrete_pavers": "f05544f3c2852e384f33fefd4b0da37e9da3369e",
+  "japanese_cedar_planks": "d17c951498700491c89317926c02e59efcd5f34b",
+  "jersey_melange": "4be112100fd14897cc82f3832342db6bd8234d1e",
+  "jogging_melange": "79a8208d57e8307e6c3834a35351b788f7bb557a",
+  "kart_club": "055d0f7e325dd1d8feb2f54cf61e7427af83c6e2",
+  "kiara_interior": "3bf89797d667e568711f0a55b48a511ddce57d60",
+  "kitchen_wood": "82e0acd2c0c73f1669c4c9e7dc94feec92051ad1",
+  "knitted_fleece": "c316169377ce2f8e7231f440d66ade416974ede2",
+  "lacquered_cherry_wood": "51529acac26452171bca6186287876dfd926378e",
+  "laminate_floor": "b22ed6cf5a73e9bed7c80e57d5eae76e357f8c4a",
+  "laminate_floor_02": "c5bf4f78e51905d1dc9c8b408abedc65b1933483",
+  "laminate_floor_03": "60bb44415037f5874fd9294579d5709bd104d405",
+  "lapa": "2b982677f492b0c7b85a77fbeff70be4cddc1292",
+  "large_corridor": "f0f93d1dfbdc73aa994befb36e8e56276f6cc4a1",
+  "leadenhall_market": "03916194a37bd15a1df6e0f9b0a2cca2575e86d3",
+  "leather_white": "f772dd6a44080e64a320989faeb12bae236109cf",
+  "lebombo": "3df0dbdeb1a64627748d8a75168d2cb297686a06",
+  "lookout": "290c4c487cba5344aa162bdaaf02728c41d4db9c",
+  "lythwood_lounge": "bb9168513492480205b6c7408ef9bfe3be60bd80",
+  "lythwood_room": "ea0d9747c2e4f020c56624dba34b53276ca7e483",
+  "machine_shop_01": "4d69e1f8858b4300ed2544f40b45c14d96ac8e86",
+  "machine_shop_02": "b1d1786cddf7b9a83f8d77dd1e79ac577fde8998",
+  "machine_shop_03": "401d0c78ea9d72598682838cd75d8c49878d5617",
+  "marry_hall": "74ddf0962e1d652cdc401238a3de540c269b4743",
+  "medieval_wall_01": "08c1f2f29ee8aaf1d09d0b785eb66c6f5292393b",
+  "medieval_wood": "b8908557c616ef8ae1433ce664aaccbe3f9ed430",
+  "metal_grate_rusty": "a373035c3b7e71b0085cb6823f16f9f05a8c32ad",
+  "metal_plate": "1046b39bf68d65eeb80dab84a99186a453ee94e0",
+  "metal_plate_02": "9b37fd795ff54dbd956f155a26e8d675490690ea",
+  "metro_noord": "ea67b76f5096af865035746b7e9a994d13158691",
+  "metro_vijzelgracht": "5fcf8a9087a395531691534db86cd287248ae9e1",
+  "mirrored_hall": "3e61d2c9ab1cd132b11c9689cea21766c6bc15c0",
+  "missile_launch_facility_01": "3eba3bc752c1edb299131fb4b524065ef37903de",
+  "mocha_oak_veneer": "be1073413294be3a897a5ec88de50d461f19ccce",
+  "modern_bathroom": "eae73f17be3e468a621600361a3e14d389c71f90",
+  "monkstown_castle": "8b9fbd0c2acea23a9149ffc49ffb887760b82a36",
+  "monochrome_studio_01": "046964a3663a08fc3d6fad535ba5f11fc2bfddca",
+  "monochrome_studio_02": "64203470d3a401a68c506b6bbc4692e7f5c12455",
+  "monochrome_studio_03": "bc8cdfba2e8ae74b60f16cabb7a250e1f8a38caa",
+  "monochrome_studio_04": "f9c6d6dbd0fda57512eb66e86ec31eb35c77e284",
+  "moon_lab": "656a7e795cc37ffa44f8ecb790e5b4957b5056a0",
+  "mosaic_tunnel": "7a11d6b51b990287b3863bdc1a1608238b6c5763",
+  "moss_wood": "2309b62acdfc4bffc2566ac0f8aafa3de3ad5846",
+  "museum_of_ethnography": "5af6db149b07b21d2b474927f7d9e363983dd959",
+  "music_hall_01": "e2e2980c2925f52101d90c09a19a560cddf4d4de",
+  "music_hall_02": "c6df2f5e359b25a0a4ecee1e8dfc329ea93cb5eb",
+  "mutianyu": "e7365e0c99fe52efe356efdd8ef30ee24ee30f9c",
+  "natural_walnut_veneer": "9b528e5f85707c2a16175fd12eb930ee862b2c36",
+  "neon_photostudio": "63840b5e4e217c75e509c92546bf0cc8064389e5",
+  "newman_cafeteria": "7779e6509752637bbadf7e835c22375cb162e710",
+  "newman_lobby": "40ce70aa63389487cf818bb624811aff3f5160f3",
+  "newman_locker_room": "0d7b3d08eb8d6f149d1e6ed4ec35509a4cb2e5b2",
+  "oak_veneer_01": "a443b579da009eae524d5d318fc999faf964671a",
+  "oak_veneer_02": "abc574487c16a8d120816bca286242575d61016a",
+  "oak_veneer_03": "58ab172c93eed9c38f38accdd4dc9f1ac85eecad",
+  "oak_veneer_04": "8409750eebb1ff4bbd577e903342a09632b82f4c",
+  "oak_veneer_05": "48b7f6c0240716005409a1696e1adaa855d23806",
+  "oak_wood_planks": "3d6efc312fcf1704fba7b78c1aa0ffb7159ada22",
+  "okoume_veneer": "73a05ec52e54e949d1445f5d54de050ca09ecfeb",
+  "old_apartments_walkway": "913481d85504673317d3f32f327d926c72f03b62",
+  "old_bus_depot": "ba072f6236db1c9ba06d9857467f6047dc9362e1",
+  "old_depot": "7feb61324a95ca160c246587ec14728b5b2236f5",
+  "old_hall": "deb24f90c388af8844e5dc8d2d8b302f4d41b035",
+  "old_mosaic_floor": "34851e3c81364f7b15fa972b13cebfbb689efe23",
+  "old_planks_02": "c868e26bcf8f82a4994c154b5529534552f2fc81",
+  "old_room": "27135922bcb9d1e501fb8f2304699b45fe9f4c8b",
+  "old_wood_floor": "fd59ad577af8185aa6702142c57265b3bfff8aa4",
+  "old_wooden_floor_01": "5641dcc6d7bce8b389801483cea06913cfce0f73",
+  "old_wooden_floor_02": "66ff273ef3133784e21c79aa1b18a5b66cf36097",
+  "old_wooden_floor_03": "21a95498dc1a09e887ff58e14aadce93f2a2f75c",
+  "olive_veneer": "c7e397c1fa5e42ffa6d1eb6c1b276a68249541e0",
+  "oriented_strand_board": "f3a785a554208c95d0fb2e4e5ca831aa8cf51422",
+  "outdoor_chapel": "c447f2a1ff26111b05cea3c445e1cd87cd909c64",
+  "painted_concrete": "06bad4a77cd9cf78589919d9a7cc0d083f1065c0",
+  "painted_concrete_02": "64fd770fa7114f5aa18ab8c7face3083df6e1716",
+  "painted_metal_shutter": "10d2f71789c8dc02a4a0e6cbb20d021a6c032d42",
+  "painted_plaster_wall": "77e9d68a3359a2815a60a62fd3f0eba0f2f41994",
+  "parking_garage": "58a041ca99a9f2b8a216a784b7032c0c5abe7e64",
+  "patterned_clay_plaster": "19c4625322fe7472c0cd00db6d03095d6cf36b48",
+  "patterned_concrete_pavers": "286393379d79d1a8d9ad0cb5c488aa1fb6d76af2",
+  "patterned_concrete_wall": "ab360d7f473a740ae69d4878a5403097266f16ce",
+  "patterned_plaster_wall": "2180548a91e95143d3b3ecd1561c71c22ccdcacc",
+  "paul_lobe_haus": "f458812ab644817bd339388fb7fc9e26eb323119",
+  "pav_studio_01": "d3bb3131dad8b80acae5f9ff165dc37ac209dd22",
+  "pav_studio_02": "d06da885e3903e7ba385122fd0f71effae41d8a7",
+  "pav_studio_03": "47ff2ba2f89d2f18996201dfe83214f70c922370",
+  "pavement_02": "118276f4f44c24ffcff3c88664b905160bf0c243",
+  "pebble_embedded_pavement": "15cc8ba729bd8b6e9194db8ec2d1b4470a93af9e",
+  "penguin_museum": "26f768bf817ae02425232042fc267a2b1d3ac218",
+  "peppermint_powerplant": "7b16e1dd070cdbad2f4b65cc6beec5df8b795a1b",
+  "peppermint_powerplant_2": "21c38abd6f71ec61571848bb7b6fe2510a570c95",
+  "phone_shop": "a27459e925b40dcc15c416ff3657fc51c89dd0bc",
+  "photo_studio_01": "2cc6d14e4bfed4846d01b16af62268384cd36c9e",
+  "photo_studio_broadway_hall": "d88460e8130f86292b9d8627ea4b9b4e98cca048",
+  "photo_studio_loft_hall": "ccf741c0d7d4f7a771458176b5a29d18ada63d48",
+  "photo_studio_london_hall": "61b53caa912049b25a901415dcb6602553afac87",
+  "pillars": "793f0f39679924c39569576950718318208f481a",
+  "pine_attic": "c838aa5af9e5faa4bdb4501166b970151540840d",
+  "plank_flooring": "d673bae3fc29ad2f41910b88920795221d47ecbd",
+  "plank_flooring_02": "5d09ec4a0a11e9090690b79a6b746f77c2bf7374",
+  "plank_flooring_03": "48a40d7d319f555e2925f151dc7ba86df2b1ea25",
+  "plank_flooring_04": "aa4021474e24d977ddfaa6565a0bd29943138820",
+  "planks_brown_10": "e74b07dba7af8a564a17f72335a9293a4771cfef",
+  "plaster_grey_04": "48abfab22b2a678210fada496f7218c5333e7681",
+  "plaster_stone_wall_01": "be315aa9599d4dcdbc1d496a22443fd7c99b0906",
+  "plaster_stone_wall_02": "3a1a45369ae2339eb073f6768f81e42998a61212",
+  "plastered_wall": "5d40616b58828fe643021ca57a6182d2342973aa",
+  "plastered_wall_02": "7c1a4852bf45172f3e4299cee1c645076bef1f39",
+  "plastered_wall_03": "cba0b6944694212a7e25801e7a9d8513894a2822",
+  "plastered_wall_04": "6d3a95313563598622a45bdfe02137a3e590cc30",
+  "plastered_wall_05": "54bbeadb70e4f20a54af2f1a6633d195d344308c",
+  "plywood": "71277f7973f476845a1464810f133500691c2e43",
+  "polar_fleece": "de9304ba352bc23a0c3a9635325f4bcb4e2628a5",
+  "poly_haven_studio": "0ff8ab9e5f1ceb8b5b1d6f39d4730e0525da4330",
+  "poly_wool_herringbone": "4ef2868d578f407e6aa9c761d7743b5d0a9c3918",
+  "precast_concrete_wall": "090e1edfed175531830fbb8757637eb10240504f",
+  "preconcrete_wall_001": "c3ac0a79f2680e8c107f5c15e65d4ffcfa5b3e0f",
+  "preconcrete_wall_001_long": "98034e919a4790555b0b48b3e15e7f5dfe68c481",
+  "pretville_cinema": "0846a558f1b734360834d81ba078789a13c988eb",
+  "provence_studio": "545c27452a94f746d210cbad21cf2a82c4b27d82",
+  "pump_house": "b4f35c34728c4343eda23d1af380061e9301b891",
+  "quatrefoil_jacquard_fabric": "289ec1d471e918d27f469f0247b40cc6894f7204",
+  "raw_plank_wall": "55d322b77f98f3222d72b263757e3b1e5b78340f",
+  "raw_wooden_floor_01": "79aa5ba35afc65bc692a99467ea7c1c642d85ccc",
+  "reading_room": "35350d57673461f38c0b0562132173ffe09d6119",
+  "rebar_reinforced_concrete": "ce08dbe0bf943bb59c07862738a87e7375ba7e9e",
+  "rectangular_facade_tiles": "3cc65e2d2b0313b37a9f917171974ade92887290",
+  "rectangular_facade_tiles_02": "b2a5754d30a40a5a9fb473c67fb0782f7bfa4d0c",
+  "rectangular_parquet": "c6a01753dcb7d1c17a303ba3e3af668abc501896",
+  "red_oak_veneer": "041f6ae04932cb31a7811fd05b1ffd46414efe30",
+  "red_plaster_weathered": "4850592f5d66ffa9b6513a1cf9686b8285c3d129",
+  "reinforced_concrete_01": "a290398eb997a1a69c4b9ef4ccf556aa575187c8",
+  "relax_inn_seaview_suite": "354848cd61e1371674794700e4fe3d73b663c64c",
+  "ribbed_block_wall": "c331c5c229de9302133310db0eb69c1f736dee24",
+  "ribbed_concrete_wall": "5a6461da279ddfdece87c0fc5b88a21710b66db8",
+  "ribbed_corduroy": "31ad0d0e5381a04f8297ebb77553fe8f6447de7f",
+  "romantic_veneer": "3b9a6f7f6346bf9e084d613a6f8b021d0cfe172e",
+  "roof_planks": "af0dd0eed9b11db1b861e998934d819e59d2deea",
+  "rosewood_veneer1": "e139e2515aa26af4c5d2dc9eda96679e0629964f",
+  "rosewood_veneer_02": "61b3830d369724db1f67caa1862f0a36b23a5168",
+  "rostock_arches": "956cc46414c4bad85ab2265f59c406e01dceb59b",
+  "rostock_laage_airport": "ac9c454abd5367ff42d5f657733e6162a0842acf",
+  "rough_concrete": "38d884db7ce867ff2e6445a31abfe70aa5adc7b5",
+  "rough_linen": "4e637f8a844f5100c96dc1b33d4d63fd7309797a",
+  "rough_pine_door": "144b2cd6ad790ffd8d12e00fa1ec5eff826636b1",
+  "rough_plaster_brick_04": "947a53d4e3f9ecb4dc7e0b9226f2d0874ebb2337",
+  "rough_plaster_broken": "9d619c3bc2e3b46bd3e4e11f6dce09527351c2fc",
+  "rough_plasterbrick_05": "19e3e7b7f128bb6eb40f670f5f0262eb28cad414",
+  "rough_wood": "2d89c64601e620069e9caaf3ede0d7494d430138",
+  "royal_esplanade": "f54517ed7912eecb4e59eec6e9b302f5200e3323",
+  "rust_coarse_01": "c20faac0db66a29d5b52f5c45a4ca333e5d6471d",
+  "rusted_shutter": "83ef1fa524cf8f60d1c79fcb0592c25df5d46622",
+  "rusty_corrugated_iron": "97bc0d11ea7e5d919b47f2c287639afd5332ce69",
+  "rusty_metal": "ab21e23da2cbaaad84636c4a2fffac04dc4e72e7",
+  "rusty_metal_02": "2595fd56a6313da94557337a298aff4b162e7704",
+  "rusty_metal_03": "2ef230b9065b0868c06d7ea7963e58da94f34261",
+  "rusty_metal_04": "1c144f4e2b09d58f75430ae32d992b5d8aae53eb",
+  "rusty_metal_05": "65939dbb490cb4e4cfaa9664f7f18e5eca7b4ce5",
+  "rusty_metal_grid": "d7c289b9061f727eb95f55f8195b671c96e19498",
+  "rusty_metal_sheet": "a0dd37953e936efe4bfe73bd73c4602e596d0be3",
+  "rusty_metal_shutter": "0def4a46919285f62086cf86200fb1c9915bc2c5",
+  "rusty_painted_metal": "565279d4180007b072dcdd769755ba77918b5d55",
+  "sapele_veneer": "113a156a88c9ee2ea9fd0a56c8898671b7b574bd",
+  "sapele_veneer_02": "9173ee0ffca8487b806329cd3299de2fe8eccc53",
+  "school_hall": "d755b248d8d4f20694397d81e282dee9dee5f73f",
+  "school_quad": "99e4539cd2bcd11dcb4cfe960227d573a06a3326",
+  "scuba_suede": "c66f1b428f65f5ba0e6097c9ae96fbf8e5cbd03d",
+  "scuffed_cement": "b4c01780bae3bf70dfe5a622e29e60d1ddc9a663",
+  "sculpture_exhibition": "947dd184599edb0197be78f78d99b82bc9252694",
+  "sepulchral_chapel_basement": "628f00cb963f71cee662bd3700c58051bf555d6c",
+  "sepulchral_chapel_rotunda": "6acac9c2ca14629b49fd3f8d983b9467a59697b9",
+  "short_tunnel": "9fc69c056c26e9a82260df2037752a3c3c5d98f0",
+  "silver_oak_veneer_01": "6901eba83eba086e49984f08c7da9f59f0cc8af7",
+  "silver_oak_veneer_02": "fdc4f522071a076f1189bd2ba409534691660305",
+  "skylit_garage": "7b12b134112a04b2293caf46e87d324718677494",
+  "small_cathedral": "be581d457396d419de147e9ef491643205cb9429",
+  "small_cathedral_02": "569d4511269d1dbc0c40afcc5d918cff50d184b2",
+  "small_cave": "5a47e670dcf9d8fd587296e4631bb549a2e0890e",
+  "small_empty_house": "be0c8c1d839b50b4f31ed991b49a34fd542f6726",
+  "small_empty_room_1": "5e05dc62279d0e3b9409838c4701b56fe54375eb",
+  "small_empty_room_2": "59176e5eaba893cc0300dfd7c82a351dd5e41b4f",
+  "small_empty_room_3": "24966e7ec82e97d4891f1f3fa2c92ddb54c62e53",
+  "small_empty_room_4": "6974f03fa41c4268c2bfe88e2c2362100f5a4db3",
+  "small_hangar_01": "fd3900ee4bd4a135456a6e429fc650421d0e84d3",
+  "small_hangar_02": "c725e75fe488f36c7b8b35ce1a19d6fbcb6b4fd9",
+  "small_workshop": "dacaf3137350ede6e4bb22aa977c6c4485e106da",
+  "smelting_tower_interior": "8ce97de2c20453da37fae5e2815305c611d1f4b5",
+  "smoke_speckled_veneer": "776504f604d2bc548b3f906942160b245e1bc70b",
+  "smoked_walnut_veneer": "34725505ed0b4136345300ce5667412a3568ae92",
+  "smooth_concrete_floor": "9c4de5db66f9fcd159d338ed3c92cc9606a43c4b",
+  "solitude_interior": "be1e3ea844461e2808ec3e4dd38760110af9421a",
+  "square_concrete_pavers": "45c161d7c479096ff1687e251892a21e28eee651",
+  "squash_court": "384ca979b9ec02fba47f68cbbd284460a32a0a18",
+  "st_fagans_interior": "a4f36157903ddfc9310182099607a711d97f1850",
+  "stained_pine": "948141284d6eb948ccf9f15019a2d6bc748aeaa1",
+  "stair_planks": "eaeec84b7e0d199fe13d66cddf109a53e11121ea",
+  "stone_embedded_tiles": "b3edbde450690b24fa35bde621a6b42aa9aa66d8",
+  "storeroom": "dc58927d23e4c7ae995944390a92781fc8707097",
+  "story_studio_01": "2ff413fcb837ba8d5bc5a7ad54a2f57d1a856f3c",
+  "story_studio_02": "23c5edfc75fcc095cbdbe05a9c222b9cfe1247a8",
+  "story_studio_03": "8d15005729bc4aaf7b0ee12febd65a636b3f8ec8",
+  "story_studio_04": "585620aeec71aa498d85367c76e744766cf69e8a",
+  "story_studio_05": "72ff322c632e9761f57eefba678a4917389e1ff9",
+  "stretch_poplin": "040e1a500b3ee71a0b19c9df47054db76955fd82",
+  "studio_country_hall": "1c12602b6fdb1ead5ba331b28b54b2b8da404e72",
+  "studio_kominka_01": "ef85fffd3b7a768999d325aa0cf24e31f002e077",
+  "studio_kominka_02": "b02b2b23dbea0195e0e080130609630bb1eb99b5",
+  "studio_kominka_03": "f1ea70e56aeda7ff6c6a7a0bf3d386523652e528",
+  "studio_kominka_04": "833afcecb7ff291999036900adb99f819ac3cefc",
+  "studio_kontrast_01": "80a2076bcee8cbef59cb11eab2db2aa77f202204",
+  "studio_kontrast_02": "8800b0878658c2b43abdf626cf0f3d6784c0d17a",
+  "studio_kontrast_03": "af423cddd084cf4dced3f4ae2bd4607c0cb247bd",
+  "studio_kontrast_04": "aba9394fdc5d06fc4edd57fb041df2bf074a3c3a",
+  "studio_small_01": "1da02fca2893c0e7f168d11469703a1ee93937ef",
+  "studio_small_02": "b79a592c8bc373cc2537c369180974e36716bff1",
+  "studio_small_03": "d69ec09a43016714fd0dda163b3b0c585c968f56",
+  "studio_small_04": "f62962bf17db2a88f77891df8c2a6b27f53bd23a",
+  "studio_small_05": "cdf8359dcd93edbccd4fc26ae313added558d11a",
+  "studio_small_06": "4595f4712d292f33a140f9b06bde53adc0970297",
+  "studio_small_07": "d68f99ad6dd98565cc611537ff58198c01ad49ce",
+  "studio_small_08": "fd97af68d48d8fe35ca4556b5a7a28938906d37a",
+  "studio_small_09": "ffa1de6f4c30e34f97f33af13411c4b4a08543d1",
+  "studio_wizja_01": "78640d0fcdb3d3eabdb9a0d06c9387eb8fbf44fe",
+  "studio_wizja_02": "4104a6157a135ac0ed49a723f7820f074b5ed417",
+  "studio_wizja_03": "4c3b4bfbd64bd01695c9a8dec7953db71e1248f3",
+  "subway_entrance": "b100efd9b87558cbe738b692fd925caf89bf487b",
+  "sundowner_deck": "1332b07f69f92302b843eeddb2d22ae8be8534e1",
+  "surgery": "05067db790ac21bceae8f1e18617720d4f162f95",
+  "synthetic_wood": "b16e0c7fac2bf57b65c16933165e7aca9d833f45",
+  "teak_veneer": "81a422ab12abf7df21f2c39122fdd2ae378b48f0",
+  "terlenka": "0b5e6d78db1adba1f3be06f400052467c43bc98c",
+  "terracotta_floor_tiles": "269baa11e585f97d7c9f51bc9c6b2fc6abbe3dc0",
+  "terrazzo_tiles": "62f6e4d8c61e84c16c55b049f4e0bcf4a8cb45b8",
+  "terry_cloth": "28b33177cb7034818d4a932322de37cf9f70f93c",
+  "teufelsberg_inner": "2e1270b90849ac004aaa1e4aa9bec9485f2f5b71",
+  "teufelsberg_lookout": "9ca98ed1948c3785d20ce0bbe32652622269d698",
+  "thatch_chapel": "f1d8af398eb1a175aec2f538029d0b639c54cd6c",
+  "theater_01": "ddb59d6b2338c7cd116dad72ef2732016f9f9ccc",
+  "theater_02": "0aac7283c144d4d10e15586ad1fe106d14360348",
+  "trekker_monument": "c9ef4d5b76bf9eadb9e8ee9ddcbc1e3bbd0b5983",
+  "tv_studio": "f473d7f1895bc7bdb6e8159cddce6d992e851922",
+  "unfinished_office": "a67a21e5017b702d5420081727a57ce9e52af326",
+  "unfinished_office_night": "830c341749b78d24f7030755d4bd13a75873a66f",
+  "university_workshop": "af4db35e297bf67b0be8af424552e3e7d640af74",
+  "ushaka_sea_world_aquarium": "64eec12300f042a4a038bf597b4187a89dd4282f",
+  "velour_velvet": "e306095d7fc7da415ba88dcfcc36cb894846a6ff",
+  "veranda": "0182c75181259cc8c11546583effd743f7760cde",
+  "vestibule": "536d64f273b256de2c746797662596952b9c5077",
+  "vintage_measuring_lab": "ae5a6f490377d3b6d21a37ed67bf9b504b3ac5e7",
+  "voortrekker_interior": "755399bfc3c20b19f417a864c0f49d61617d2185",
+  "vulture_hide": "24e6cc4c0b2b0c5fea0e6f65e02b65d836736bdf",
+  "waffle_pique_cotton": "cc5c1125053d2003090f5e2932ef719bfb33c73a",
+  "walnut_veneer": "ec8241081b595af3d65be98c1314d5df09394eba",
+  "walnut_veneer_02": "953cce0390f35e46ddeb50920b8f2959d193eb4e",
+  "warm_bar": "116dd1b62d948b2c82a68f9665eda6699d8ad11a",
+  "warm_reception_dinner": "81a694a7e3e1fd5eb431b9999cdc3739a398bc3f",
+  "warm_restaurant": "36c5e400a0a0b7edd784232a853ac241f1740220",
+  "warm_restaurant_night": "4ac4ffc52ca448cc6eeecb47bb674ab638c7687a",
+  "washed_grey_oak_veneer": "6baa0dec66ef3cff5dda6c0fc7601f3433e6db75",
+  "weathered_brown_planks": "bb75a87a3b6f3a9980acfd40bce5bdb4e89a5cf4",
+  "weathered_peeling_timber": "5cdf4531c71c0973bdc4966ec222f019c3920456",
+  "weathered_plank_siding": "2abcb76d5b6adf54f2e033d181740d82c0585376",
+  "weathered_planks": "d1e9bc9a7a2bfc0d2bd642a7bc18519b539e6339",
+  "whale_skeleton": "1eae7a807574936b5c7ce7d49d13cf4d5b722987",
+  "white_chapel": "ae4e596e650f9d5f304a852745ed450430f4f908",
+  "white_home_studio": "2463770e451eb956d992fef2602a73c0a1af87ad",
+  "white_maple_veneer": "5be8d1761b5664324112e7a911536a8395ff44a1",
+  "white_oak_veneer": "26c153c913feebf19d0ce09ce70dcd3b2b7443b5",
+  "white_planks_clean": "0deaf60759552def289291b0f87c7f4ec39da900",
+  "white_plaster_02": "508068441dd24eb06ef6d269a43f6ea7c8bade6b",
+  "white_plaster_rough_01": "7a9abe9055d0bd52d808df88ea2d6e48bee9a78f",
+  "white_plaster_rough_02": "4b74a30241eabbfcb8d6728b2b4f72379bc6b316",
+  "white_rough_plaster": "160b7fd720a094bae0ce72222c9bbc8101fdbcdd",
+  "white_stucco": "6130f832c1ced67099984a28a99031483624ce44",
+  "white_stucco_02": "9706a53f7beb59e340627443d2d97cd0eafc1a4c",
+  "white_studio_01": "2881de64bbc90bbccbbc52ae40aaeeae94ee5f31",
+  "white_studio_02": "733cc37984be0eba9f76d678941bc747f7e2b45b",
+  "white_studio_03": "4a0feac9d574c6ccff79f5dc56f2a30b91355638",
+  "white_studio_04": "799ec8870f495321d0b49f7d9d3753d1bd10c1ad",
+  "white_studio_05": "c91d9c32f8b9f54d0d05cce38b67a05fa90f9516",
+  "white_studio_06": "1dd99d5b99f1d083fc63c2214dd701583c9b2d74",
+  "witsand_woolshop": "43e6e30dff0ccfcc2c88e0969c9f0cb75d577fd1",
+  "wood_cabinet_worn_long": "8c3a4716ec60ff492d14322844c268855c9771b8",
+  "wood_chips": "1772ad0fb8c2185c641433c2ddffa88cb001eaf0",
+  "wood_floor": "a44e6375a09ab98780b876e709f2629e7ed30409",
+  "wood_floor_deck": "3e27c4f1228d6f2c6ee3b27cbd2a9fc7f0d7117f",
+  "wood_floor_worn": "275a525261d4c4d1f488b870ee610448a96201cc",
+  "wood_inlaid_concrete_wall": "dca904dac1b9c898591384e0e8b987b4f571aff4",
+  "wood_peeling_paint_weathered": "477efc13ced9f70916939064f880c9a610979f80",
+  "wood_plank_wall": "8f5479dc8011f76e526cc29dd55f7f9adbfb8dfe",
+  "wood_planks": "1742bf4a727e0443e7ca3fc67b01f68ff45a2ec2",
+  "wood_planks_dirt": "03a469e1a3fff8cf86d19a9da4550f4bce6f13e5",
+  "wood_planks_grey": "957dc541af3903b0c3f586ddf67fc3899bed42f5",
+  "wood_shutter": "49e5d59532e49d26235dd956eb7e9402d276d3e2",
+  "wood_table": "d1c2354499482c26b3648cd72d81f51414f11050",
+  "wood_table_001": "141bbae9092a1169e3060de60359d9631592e6a4",
+  "wood_table_large": "f5332e5e0fc48e1861abf19f01c46599874e2c37",
+  "wood_table_worn": "92fde8d58df92dd57a0a2854a6a6aeb79317b750",
+  "wood_textured_concrete": "466c66b33606367ba5add7df975e8571617e4931",
+  "wood_trunk_wall": "6828e9dafe922fbf63cd412a8803a6c775d7298c",
+  "wooden_barrel": "1e1231fc602bb56e0ea4a4a4d820eb0bb580c358",
+  "wooden_floor_01": "d5604305db653976734724d914f6451ec2350343",
+  "wooden_floor_02": "781102842eb33013e7fd7511c66fb243cd1a3fa1",
+  "wooden_garage_door": "adac27d2d94baad539d946706e7e16174cdf6242",
+  "wooden_gate": "9df132084ad708db44a02977a66f5b4870b3370d",
+  "wooden_lounge": "8e8f94e0bc67b5ad442d8f78cda7b6ae1480652d",
+  "wooden_panels": "9598a21ac90fbb2ecb01e6df10e6da2a4ff8d6e8",
+  "wooden_planks": "3bd84dff0e4cc93dd451fa92de3ddaa553a80e3e",
+  "wooden_rough_planks": "6293418c500600b00b863265e25b2b98814fbb09",
+  "wooden_studio_01": "80b4f6afd9b645dfddc1392af96635e6c902643a",
+  "wooden_studio_02": "dfd068e06336f99e636dfcd370b464bb8eaf5646",
+  "wooden_studio_03": "56ac70984bb8b64402e11d318f6063d699e4b34e",
+  "wooden_studio_04": "0c22e1be0b1ae51aed10d1be1bf584e2e7e2816b",
+  "wooden_studio_05": "532c5c4d766ccee35aabe7f18ff9da6438a77ad8",
+  "wooden_studio_06": "5902901252a5db5f6bc4b5d933302c4b112d445c",
+  "wooden_studio_07": "129ab25a3675c529c1aa050f74743df8d18379b7",
+  "wooden_studio_08": "9eeab1267854449b1ddbcc1e26fc64b90b6603b0",
+  "wooden_studio_09": "ee5eb7b73d5711133d9beb2124c5d461358588ba",
+  "wooden_studio_10": "b29c38dad436d95d2a08d5b25183997ad9280f6c",
+  "wooden_studio_11": "90ea514fed93c417162a192bf8696ac92f53ec07",
+  "wooden_studio_12": "4293ed082f9dde8cfe3be6e5d4238a5d078f0725",
+  "wooden_studio_13": "db269f7da41c0f34485a16a6ef6e0e1f09eb9caa",
+  "wooden_studio_14": "fe75c0efe4d314271d5f2ceaa17fe1f565ffbe81",
+  "wooden_studio_15": "9086c9769282019dded8d930c7c0640d30dcf02f",
+  "wooden_studio_16": "35e1cee79e4a82f0512b544fe52e16ef49e96c11",
+  "wooden_studio_17": "a3f4dd77ad2f0604d681ef0d9cb449bb45df5168",
+  "wooden_studio_18": "ae358c638032b6fa613ea7fa4dd3c0a55141d85d",
+  "wooden_studio_19": "13c05a4f6f4ea07ccc7018e2ce0d0d65a3f66d4d",
+  "wool_boucle": "8b639b50e18a7d4c14f2fcf28340d37448bd35b1",
+  "workshop": "0f302e9ab08a082147aed9f590a457459a49ea79",
+  "worn_concrete_floor": "55d9bf254afc521bd4dd94b5d7421a3e5621d014",
+  "worn_corrugated_iron": "37704a467103c27e83e12d9f5b81bb8e73ad9473",
+  "worn_cracked_plaster": "d85f5d7f59ec87f109c992323ac810173847f1b8",
+  "worn_mossy_plasterwall": "5c1c8f3f56a7a815a748a452761d0fe377faadd6",
+  "worn_planks": "c5ee2eb042a95637eeaa001d0ba93e81290ed52a",
+  "worn_plaster_wall": "d8128c74c6a74b45bda6763d66542198c8ceb9e4",
+  "worn_shutter": "1859d5e1f989291b3b9a37799947f305f78e7066",
+  "worn_tile_floor": "ccc3befd59d8d8dfabb4aaa806e9673085d75bad",
+  "wrestling_gym": "0eed9e54bce1ef67683d1ffe48dc7fbf555093eb",
+  "yaris_interior_garage": "f854c6cce96bbdb2433524a3cb75a26407d8166c",
+  "yellow_plaster": "7415835df3c77a9a0ead6b0684e62641fcc7039e",
+  "yellow_plaster_02": "655315d7184c6529e406afdf264e12c3cb6300ac",
+  "yoga_room": "293ab3380c563607b197668a9ae390140fe2f2d6",
+  "zwartkops_pit": "4bc5913b1ff3eac9573320b342288715c689d470"
+ }
+}
